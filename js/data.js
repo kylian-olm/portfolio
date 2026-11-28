@@ -195,6 +195,36 @@ window.PORTFOLIO = {
       liens: [{ label: "Code sur GitHub", url: "https://github.com/kylian-olm/Petsitter" }]
     },
     {
+      titre: "KLN Car",
+      sousTitre: "Site vitrine de location de voitures de luxe",
+      annee: "2026",
+      contexte: "Projet BTS SIO",
+      role: "Conception et intégration des pages : maquette, HTML/CSS, Bootstrap et JavaScript.",
+      difficulte: 2,
+      couleur: "#a855f7",
+      description:
+        "Site web d'une agence fictive de location de voitures haut de gamme (Audi RS3, BMW M4, " +
+        "Porsche 918 Spyder…). Le visiteur parcourt la flotte, filtre les véhicules, consulte une " +
+        "fiche détaillée avec tarifs et caractéristiques, puis contacte l'agence ou crée son compte.",
+      fonctionnalites: [
+        "Page d'accueil avec carrousel des véhicules phares",
+        "Catalogue filtrable par marque, catégorie et prix maximum (curseur), en grille ou en liste",
+        "Fiches véhicules : galerie photos, prix par jour, puissance, boîte, traction",
+        "Page contact : formulaire, informations pratiques et FAQ en accordéon",
+        "Pages de connexion et d'inscription",
+        "Design sombre et violet, responsive (ordinateur, tablette, mobile)"
+      ],
+      stack: ["HTML5", "CSS3", "Bootstrap 5", "JavaScript", "Font Awesome"],
+      images: [
+        { src: "assets/kln-car/accueil.jpg", legende: "Accueil" },
+        { src: "assets/kln-car/accueil-vehicules.jpg", legende: "Carrousel des véhicules" },
+        { src: "assets/kln-car/voitures.jpg", legende: "Catalogue et filtres" },
+        { src: "assets/kln-car/detail.jpg", legende: "Fiche véhicule" },
+        { src: "assets/kln-car/connexion.jpg", legende: "Connexion" }
+      ],
+      liens: [{ label: "Code sur GitHub", url: "https://github.com/kylian-olm/kln-car" }]
+    },
+    {
       titre: "Portfolio « Level Select »",
       sousTitre: "Ce site : un portfolio qui se joue comme un jeu vidéo",
       annee: "2026",
