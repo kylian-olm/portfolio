@@ -198,8 +198,8 @@ window.PORTFOLIO = {
       titre: "KLN Car",
       sousTitre: "Site vitrine de location de voitures de luxe",
       annee: "2026",
-      contexte: "Projet BTS SIO",
-      role: "Conception et intégration des pages : maquette, HTML/CSS, Bootstrap et JavaScript.",
+      contexte: "Projet personnel · réalisé seul",
+      role: "Projet réalisé seul de A à Z : design, intégration HTML/CSS/Bootstrap et JavaScript.",
       difficulte: 2,
       couleur: "#a855f7",
       description:
@@ -208,7 +208,8 @@ window.PORTFOLIO = {
         "fiche détaillée avec tarifs et caractéristiques, puis contacte l'agence ou crée son compte.",
       fonctionnalites: [
         "Page d'accueil avec carrousel des véhicules phares",
-        "Catalogue filtrable par marque, catégorie et prix maximum (curseur), en grille ou en liste",
+        "Catalogue filtrable en JavaScript par marque, catégorie et prix maximum, avec compteur de résultats",
+        "Affichage du catalogue en grille ou en liste",
         "Fiches véhicules : galerie photos, prix par jour, puissance, boîte, traction",
         "Page contact : formulaire, informations pratiques et FAQ en accordéon",
         "Pages de connexion et d'inscription",
@@ -222,7 +223,10 @@ window.PORTFOLIO = {
         { src: "assets/kln-car/detail.jpg", legende: "Fiche véhicule" },
         { src: "assets/kln-car/connexion.jpg", legende: "Connexion" }
       ],
-      liens: [{ label: "Code sur GitHub", url: "https://github.com/kylian-olm/kln-car" }]
+      liens: [
+        { label: "Voir le site en ligne", url: "https://kylian-olm.github.io/klnforreal/" },
+        { label: "Code sur GitHub", url: "https://github.com/kylian-olm/klnforreal" }
+      ]
     },
     {
       titre: "Portfolio « Level Select »",
