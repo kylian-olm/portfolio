@@ -1,0 +1,29 @@
+# Publie un APERÇU du site sur GitHub Pages à chaque push sur main.
+# GitHub Pages ne sait pas exécuter le PHP : on génère donc une copie
+# HTML des pages (outils/export-statique.sh) et on la publie sur gh-pages.
+name: Aperçu en ligne
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apercu:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Générer les pages HTML
+        run: bash outils/export-statique.sh
+      - name: Publier sur la branche gh-pages
+        run: |
+          cd _site
+          git init -q -b gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Aperçu du site"
+          git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" gh-pages

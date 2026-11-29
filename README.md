@@ -29,7 +29,9 @@ php -S localhost:8000
 ```
 Puis ouvrez http://localhost:8000
 
-> GitHub Pages ne sait pas exécuter du PHP. Pour mettre ce site en ligne, il faut un hébergeur PHP (par exemple AlwaysData ou InfinityFree, gratuits).
+**Aperçu en ligne :** https://kylian-olm.github.io/portfolio/
+
+> GitHub Pages ne sait pas exécuter du PHP. À chaque `git push`, une action GitHub (`.github/workflows/apercu.yml`) lance le site, enregistre chaque page en HTML (`outils/export-statique.sh`) et publie cette copie. L'aperçu montre donc exactement le rendu du site, mais le formulaire de contact y ouvre simplement la messagerie. Pour la vraie version PHP (formulaire enregistré dans `data/messages.csv`), lancez le site en local, ou utilisez un hébergeur PHP (AlwaysData, InfinityFree…).
 
 ---
 
