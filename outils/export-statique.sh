@@ -12,7 +12,7 @@ SERVEUR=$!
 sleep 2
 
 URL="http://localhost:8123/index.php"
-for page in accueil profil parcours competences projets contact; do
+for page in accueil profil parcours competences projets veille contact; do
     curl -s "$URL?page=$page" > "_site/$page.html"
 done
 for id in $(php -r 'require "models/PortfolioModel.php"; foreach ((new PortfolioModel())->getProjets() as $p) echo $p["id"], " ";'); do

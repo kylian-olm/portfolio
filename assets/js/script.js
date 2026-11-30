@@ -13,7 +13,7 @@ burger.addEventListener('click', function () {
 
 // 2. Compteur des lieux visités (comme des succès dans un jeu)
 //    On garde la liste des pages visitées dans le navigateur (localStorage).
-const lieux = ['profil', 'parcours', 'competences', 'projets', 'contact'];
+const lieux = ['profil', 'parcours', 'competences', 'projets', 'veille', 'contact'];
 let page = document.body.dataset.page;
 if (page === 'projet') {
     page = 'projets'; // une page projet compte pour l'Arcade
@@ -44,3 +44,38 @@ document.querySelectorAll('.barre__remplie').forEach(function (barre) {
         barre.style.width = largeur;
     }, 100);
 });
+
+// 4. Veille : filtrer les actualités par thème (attaque, défense, règles)
+const filtres = document.getElementById('filtres');
+if (filtres) {
+    filtres.addEventListener('click', function (evenement) {
+        const bouton = evenement.target.closest('button');
+        if (!bouton) {
+            return;
+        }
+        const choix = bouton.dataset.filtre;
+
+        // Le bouton choisi devient « plein », les autres non
+        filtres.querySelectorAll('button').forEach(function (b) {
+            b.classList.toggle('bouton--plein', b === bouton);
+        });
+
+        // On cache les actualités qui ne correspondent pas au thème choisi
+        document.querySelectorAll('.actu').forEach(function (actu) {
+            actu.classList.toggle('cache', choix !== 'tous' && actu.dataset.theme !== choix);
+        });
+
+        // On cache aussi les titres de mois devenus vides
+        document.querySelectorAll('.actus__mois').forEach(function (titre) {
+            let suivant = titre.nextElementSibling;
+            let visible = false;
+            while (suivant && suivant.classList.contains('actu')) {
+                if (!suivant.classList.contains('cache')) {
+                    visible = true;
+                }
+                suivant = suivant.nextElementSibling;
+            }
+            titre.style.display = visible ? '' : 'none';
+        });
+    });
+}

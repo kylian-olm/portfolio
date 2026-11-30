@@ -19,6 +19,7 @@
 .theme-competences { --accent: #ff4d4d; }
 .theme-projets     { --accent: #c77dff; }
 .theme-profil      { --accent: #4cc9f0; }
+.theme-veille      { --accent: #ff9f1c; }
 .theme-contact     { --accent: #ffd23f; }
 
 /* ---------- 2. Base ---------- */
@@ -106,7 +107,7 @@ h2 {
 .point { width: 10px; height: 10px; border-radius: 50%; background: #2ec27e; }
 
 /* Les 5 cartes « niveau » */
-.niveaux { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 60px; }
+.niveaux { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin-bottom: 60px; }
 .niveau {
     --c: var(--or);
     display: flex;
@@ -125,6 +126,7 @@ h2 {
 .niveau--parcours    { --c: #2ec27e; }
 .niveau--competences { --c: #ff4d4d; }
 .niveau--projets     { --c: #c77dff; }
+.niveau--veille      { --c: #ff9f1c; }
 .niveau--contact     { --c: #ffd23f; }
 .niveau__num { font-family: "Press Start 2P", monospace; font-size: 9px; color: var(--c); }
 .niveau__icone { font-size: 40px; }
@@ -309,13 +311,63 @@ h2 {
 .message--ok { background: #d1f5e0; color: #0b5d33; }
 .message--erreur { background: #fde0e0; color: #8f1d27; }
 
-/* ---------- 11. Pied de page ---------- */
+/* ---------- 11. Veille (Radar) ---------- */
+.veille-sujet { gap: 0; }
+.veille-sujet p { margin: 8px 0; }
+.veille-sujet__titre { font-family: "Press Start 2P", monospace; font-size: 14px; color: var(--accent); }
+.veille-sujet__question { font-size: 20px; font-weight: 800; }
+
+.etapes { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+.etape__num { font-family: "Press Start 2P", monospace; font-size: 9px; color: var(--accent); }
+
+.sources { display: flex; flex-wrap: wrap; gap: 10px; }
+.source {
+    display: flex;
+    flex-direction: column;
+    padding: 10px 14px;
+    border-radius: 10px;
+    background: var(--fond-carte);
+    border: 1px solid var(--bordure);
+    color: var(--texte);
+    text-decoration: none;
+}
+.source small { color: var(--discret); font-size: 12px; }
+.source:hover { border-color: var(--accent); }
+
+.filtres { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 24px; }
+.filtres .bouton { padding: 8px 14px; font-size: 14px; }
+
+.actus { display: grid; gap: 14px; }
+.actus__mois { font-family: "Press Start 2P", monospace; font-size: 11px; color: var(--discret); margin: 16px 0 0; }
+.actu {
+    --c: var(--accent);
+    display: flex;
+    gap: 16px;
+    padding: 16px;
+    border-radius: 14px;
+    background: var(--fond-carte);
+    border: 1px solid var(--bordure);
+    border-left: 5px solid var(--c);
+}
+.actu--attaque { --c: #ff4d4d; }
+.actu--defense { --c: #2ec27e; }
+.actu--cadre   { --c: #4cc9f0; }
+.actu.cache { display: none; }
+.actu__date { flex: none; width: 70px; text-align: center; }
+.actu__date b { display: block; font-family: "Press Start 2P", monospace; font-size: 22px; color: var(--c); }
+.actu__date small { font-family: "Press Start 2P", monospace; font-size: 8px; color: var(--discret); }
+.actu__corps h3 { margin: 6px 0; }
+.actu__corps p { margin: 0 0 8px; color: var(--discret); }
+.actu__corps a { font-weight: 600; font-size: 14px; }
+.actu__theme { font-size: 13px; font-weight: 600; color: var(--c); }
+
+/* ---------- 12. Pied de page ---------- */
 .pied { border-top: 1px solid var(--bordure); margin-top: 40px; color: var(--discret); font-size: 14px; }
 .pied__contenu { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding: 20px 0; }
 .pied p { margin: 0; }
 .progression { color: var(--or); font-weight: 600; }
 
-/* ---------- 12. Responsive (mobile) ---------- */
+/* ---------- 13. Responsive (mobile) ---------- */
 @media (max-width: 800px) {
     .burger { display: block; }
     .menu {
@@ -333,4 +385,7 @@ h2 {
     .grille-2 { grid-template-columns: 1fr; }
     .carte-joueur { max-width: 300px; margin: 0 auto; }
     .score b { font-size: 16px; }
+    .actu { flex-direction: column; gap: 4px; }
+    .actu__date { width: auto; text-align: left; }
+    .actu__date b { display: inline; font-size: 16px; }
 }
