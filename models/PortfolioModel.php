@@ -29,7 +29,7 @@ class PortfolioModel
         ];
     }
 
-    // Les 5 lieux du site (utilisés pour le menu et l'écran d'accueil)
+    // Les 6 lieux du site (utilisés pour le menu et l'écran d'accueil)
     public function getLieux()
     {
         return [
@@ -37,6 +37,7 @@ class PortfolioModel
             ['page' => 'parcours',    'nom' => 'Le Stade',     'sous' => 'Parcours',    'icone' => '🏟️', 'texte' => 'Mes formations et mes expériences.'],
             ['page' => 'competences', 'nom' => "L'Octogone",   'sous' => 'Compétences', 'icone' => '🥊', 'texte' => 'Mes compétences, comme les stats d\'un combattant.'],
             ['page' => 'projets',     'nom' => "L'Arcade",     'sous' => 'Projets',     'icone' => '🕹️', 'texte' => 'Mes projets, présentés comme des niveaux.'],
+            ['page' => 'veille',      'nom' => 'Le Radar',     'sous' => 'Veille',      'icone' => '📡', 'texte' => 'Ma veille technologique : l\'IA et la cybersécurité.'],
             ['page' => 'contact',     'nom' => 'Le Mercato',   'sous' => 'Contact',     'icone' => '📝', 'texte' => 'Me contacter pour un stage.'],
         ];
     }

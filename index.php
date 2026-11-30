@@ -22,12 +22,14 @@ function e($texte)
 // On charge les fichiers dont on a besoin
 require 'models/PortfolioModel.php';
 require 'models/MessageModel.php';
+require 'models/VeilleModel.php';
 require 'controllers/Controller.php';
 require 'controllers/AccueilController.php';
 require 'controllers/ProfilController.php';
 require 'controllers/ParcoursController.php';
 require 'controllers/CompetencesController.php';
 require 'controllers/ProjetsController.php';
+require 'controllers/VeilleController.php';
 require 'controllers/ContactController.php';
 
 // Tableau des routes : nom de la page => [contrôleur, méthode]
@@ -38,6 +40,7 @@ $routes = [
     'competences' => ['CompetencesController', 'index'],
     'projets'     => ['ProjetsController', 'index'],
     'projet'      => ['ProjetsController', 'detail'],
+    'veille'      => ['VeilleController', 'index'],
     'contact'     => ['ContactController', 'index'],
 ];
 

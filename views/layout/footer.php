@@ -5,7 +5,7 @@
     <div class="conteneur pied__contenu">
         <p>© <?= date('Y') ?> <?= e($identite['prenom'] . ' ' . $identite['nom']) ?> · <?= e($identite['titre']) ?></p>
         <!-- Rempli par le JavaScript : nombre de lieux visités -->
-        <p class="progression" id="progression">🏆 Lieux visités : 0 / 5</p>
+        <p class="progression" id="progression">🏆 Lieux visités : 0 / <?= count($menu) ?></p>
         <p>
             <a href="<?= e($identite['linkedin']) ?>" target="_blank" rel="noopener">LinkedIn</a> ·
             <a href="<?= e($identite['github']) ?>" target="_blank" rel="noopener">GitHub</a> ·

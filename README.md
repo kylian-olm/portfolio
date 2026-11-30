@@ -1,6 +1,6 @@
 # 🎮 Portfolio de Kylian Oulmou (PHP · MVC)
 
-Portfolio sur le thème du jeu vidéo, du foot et du MMA. Le visiteur « choisit un niveau » et visite 5 lieux :
+Portfolio sur le thème du jeu vidéo, du foot et du MMA. Le visiteur « choisit un niveau » et visite 6 lieux :
 
 | Lieu | Page | Contenu |
 |---|---|---|
@@ -8,6 +8,7 @@ Portfolio sur le thème du jeu vidéo, du foot et du MMA. Le visiteur « choisit
 | 🏟️ Le Stade | `parcours` | Formations et expériences |
 | 🥊 L'Octogone | `competences` | Compétences façon statistiques de combattant |
 | 🕹️ L'Arcade | `projets` | Projets (PetSitter Local, KLN Car, ce portfolio) |
+| 📡 Le Radar | `veille` | Veille technologique : l'IA et la cybersécurité (`models/VeilleModel.php`) |
 | 📝 Le Mercato | `contact` | Coordonnées et formulaire de contact |
 
 Technologies : **PHP** (architecture MVC), **HTML**, **CSS** et un peu de **JavaScript**.
