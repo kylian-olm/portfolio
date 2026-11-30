@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L&#039;Arcade · Projets · Kylian Oulmou</title>
+    <meta name="description" content="Portfolio de Kylian Oulmou, étudiant en BTS SIO SLAM en recherche de stage.">
+    <!-- Polices Google : une police « pixel » pour les titres, une police lisible pour le texte -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<!-- La classe du body change la couleur principale selon la page -->
+<body class="theme-projets" data-page="projets">
+
+<header class="entete">
+    <div class="conteneur entete__contenu">
+        <a href="index.html" class="logo">
+            <span class="logo__carre">KO</span>
+            <span class="logo__nom">Kylian Oulmou</span>
+        </a>
+
+        <!-- Bouton visible seulement sur mobile (géré en JavaScript) -->
+        <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+
+        <nav class="menu" id="menu">
+                            <a href="profil.html"
+                   class="">
+                    👕 Profil                </a>
+                            <a href="parcours.html"
+                   class="">
+                    🏟️ Parcours                </a>
+                            <a href="competences.html"
+                   class="">
+                    🥊 Compétences                </a>
+                            <a href="projets.html"
+                   class="actif">
+                    🕹️ Projets                </a>
+                            <a href="veille.html"
+                   class="">
+                    📡 Veille                </a>
+                            <a href="contact.html"
+                   class="">
+                    📝 Contact                </a>
+                    </nav>
+    </div>
+</header>
+
+<main class="conteneur">
+<h1 class="titre-page">🕹️ L'Arcade <small>Projets</small></h1>
+<p class="discret">Chaque borne est un projet. Choisissez un niveau pour voir le détail.</p>
+
+<div class="grille-3">
+            <!-- Le lien envoie l'id du projet au contrôleur : page=projet&id=... -->
+        <a class="borne" href="projet-petsitter.html" style="--couleur: #ff5d8f">
+            <div class="borne__ecran">
+                                    <img src="https://raw.githubusercontent.com/kylian-olm/Petsitter/main/docs/maquette.png" alt="" loading="lazy">
+                                <span>PetSitter Local</span>
+            </div>
+            <div class="borne__info">
+                <small>NIVEAU 1 · 2026</small>
+                <strong>PetSitter Local</strong>
+                <span>Mise en relation entre propriétaires d&#039;animaux et gardiens bénévoles du quartier.</span>
+                <span class="borne__jouer">▶ JOUER</span>
+            </div>
+        </a>
+            <!-- Le lien envoie l'id du projet au contrôleur : page=projet&id=... -->
+        <a class="borne" href="projet-kln-car.html" style="--couleur: #a855f7">
+            <div class="borne__ecran">
+                                    <img src="assets/img/kln-car/accueil.jpg" alt="" loading="lazy">
+                                <span>KLN Car</span>
+            </div>
+            <div class="borne__info">
+                <small>NIVEAU 2 · 2026</small>
+                <strong>KLN Car</strong>
+                <span>Site vitrine de location de voitures de luxe.</span>
+                <span class="borne__jouer">▶ JOUER</span>
+            </div>
+        </a>
+            <!-- Le lien envoie l'id du projet au contrôleur : page=projet&id=... -->
+        <a class="borne" href="projet-portfolio.html" style="--couleur: #ffd23f">
+            <div class="borne__ecran">
+                                <span>Ce portfolio</span>
+            </div>
+            <div class="borne__info">
+                <small>NIVEAU 3 · 2026</small>
+                <strong>Ce portfolio</strong>
+                <span>Portfolio en PHP avec une architecture MVC, sur le thème du jeu vidéo et du sport.</span>
+                <span class="borne__jouer">▶ JOUER</span>
+            </div>
+        </a>
+    </div>
+</main>
+
+<footer class="pied">
+    <div class="conteneur pied__contenu">
+        <p>© 2026 Kylian Oulmou · Étudiant en BTS SIO · option SLAM</p>
+        <!-- Rempli par le JavaScript : nombre de lieux visités -->
+        <p class="progression" id="progression">🏆 Lieux visités : 0 / 6</p>
+        <p>
+            <a href="https://www.linkedin.com/in/kylian-oulmou-09997327a/" target="_blank" rel="noopener">LinkedIn</a> ·
+            <a href="https://github.com/kylian-olm" target="_blank" rel="noopener">GitHub</a> ·
+            <a href="contact.html">Contact</a>
+        </p>
+    </div>
+</footer>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>

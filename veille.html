@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Radar · Veille technologique · Kylian Oulmou</title>
+    <meta name="description" content="Portfolio de Kylian Oulmou, étudiant en BTS SIO SLAM en recherche de stage.">
+    <!-- Polices Google : une police « pixel » pour les titres, une police lisible pour le texte -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<!-- La classe du body change la couleur principale selon la page -->
+<body class="theme-veille" data-page="veille">
+
+<header class="entete">
+    <div class="conteneur entete__contenu">
+        <a href="index.html" class="logo">
+            <span class="logo__carre">KO</span>
+            <span class="logo__nom">Kylian Oulmou</span>
+        </a>
+
+        <!-- Bouton visible seulement sur mobile (géré en JavaScript) -->
+        <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+
+        <nav class="menu" id="menu">
+                            <a href="profil.html"
+                   class="">
+                    👕 Profil                </a>
+                            <a href="parcours.html"
+                   class="">
+                    🏟️ Parcours                </a>
+                            <a href="competences.html"
+                   class="">
+                    🥊 Compétences                </a>
+                            <a href="projets.html"
+                   class="">
+                    🕹️ Projets                </a>
+                            <a href="veille.html"
+                   class="actif">
+                    📡 Veille                </a>
+                            <a href="contact.html"
+                   class="">
+                    📝 Contact                </a>
+                    </nav>
+    </div>
+</header>
+
+<main class="conteneur">
+<h1 class="titre-page">📡 Le Radar <small>Veille technologique</small></h1>
+
+<div class="score">
+    <div><small>SUJET</small><b>IA × CYBER</b></div>
+    <div><small>ACTUALITÉS</small><b>19</b></div>
+    <div><small>DEPUIS</small><b>NOV. 2025</b></div>
+</div>
+
+<!-- 1. Présentation du sujet -->
+<h2>Le sujet</h2>
+<div class="carte veille-sujet">
+    <p class="veille-sujet__titre">L&#039;IA et la cybersécurité</p>
+    <p class="veille-sujet__question">« L&#039;intelligence artificielle est-elle une arme pour les attaquants ou un bouclier pour les défenseurs ? »</p>
+            <p>Depuis l&#039;arrivée des IA génératives (ChatGPT, Gemini, Claude…), la cybersécurité change vite. Les attaquants s&#039;en servent pour écrire des e-mails de phishing sans fautes, créer des deepfakes (fausses vidéos ou voix) ou générer du code malveillant. Des « agents » IA sont même capables d&#039;enchaîner seuls plusieurs étapes d&#039;une attaque.</p>
+            <p>Mais l&#039;IA sert aussi à se défendre : détecter les menaces dans un SOC, trier les alertes, trouver des failles dans le code avant les pirates et proposer des correctifs.</p>
+            <p>J&#039;ai commencé cette veille fin 2025. Elle m&#039;intéresse en tant que futur développeur (BTS SIO SLAM) : le code que j&#039;écris, et le code que l&#039;IA m&#039;aide à écrire, doit être sécurisé.</p>
+    </div>
+
+<!-- 2. Méthode et outils -->
+<h2>Ma méthode de veille</h2>
+<div class="etapes">
+            <div class="carte">
+            <span class="etape__num">ÉTAPE 1</span>
+            <span class="carte__icone">📥</span>
+            <strong>Collecter</strong>
+            <small>Les nouveaux articles arrivent tout seuls grâce aux flux RSS et aux alertes.</small>
+        </div>
+            <div class="carte">
+            <span class="etape__num">ÉTAPE 2</span>
+            <span class="carte__icone">🗂️</span>
+            <strong>Trier</strong>
+            <small>Je garde ce qui parle d&#039;IA ET de sécurité, et je classe : attaque, défense ou règles.</small>
+        </div>
+            <div class="carte">
+            <span class="etape__num">ÉTAPE 3</span>
+            <span class="carte__icone">🔎</span>
+            <strong>Vérifier</strong>
+            <small>Je remonte à la source d&#039;origine (rapport officiel, éditeur) et je recoupe avec un 2e média.</small>
+        </div>
+            <div class="carte">
+            <span class="etape__num">ÉTAPE 4</span>
+            <span class="carte__icone">📝</span>
+            <strong>Synthétiser</strong>
+            <small>Je résume en quelques lignes avec la date et le lien, puis je l&#039;ajoute sur cette page.</small>
+        </div>
+    </div>
+
+<h2>Mes outils</h2>
+<div class="grille-3">
+            <div class="carte">
+            <span class="carte__icone">📡</span>
+            <strong>Flux RSS (Feedly)</strong>
+            <small>Je suis les flux des sites ci-dessous dans un seul agrégateur.</small>
+        </div>
+            <div class="carte">
+            <span class="carte__icone">🔔</span>
+            <strong>Google Alertes</strong>
+            <small>Mots-clés : « IA cybersécurité », « deepfake arnaque », « malware IA », « agent IA faille ».</small>
+        </div>
+            <div class="carte">
+            <span class="carte__icone">📰</span>
+            <strong>Newsletters</strong>
+            <small>Résumés réguliers par e-mail (ex. « L&#039;essentiel » de DCOD) pour ne rien rater.</small>
+        </div>
+            <div class="carte">
+            <span class="carte__icone">💼</span>
+            <strong>LinkedIn</strong>
+            <small>Je suis des experts et des entreprises de cybersécurité.</small>
+        </div>
+            <div class="carte">
+            <span class="carte__icone">🎧</span>
+            <strong>Podcasts</strong>
+            <small>NoLimitSecu, pour écouter des experts pendant les trajets.</small>
+        </div>
+    </div>
+
+<h2>Mes sources</h2>
+<p class="discret">Je privilégie les sources officielles et je recoupe toujours une information avec au moins deux médias.</p>
+    <h3 class="sources__categorie">Sites officiels <small>(5)</small></h3>
+    <div class="sources">
+                    <a class="source" href="https://www.cert.ssi.gouv.fr/" target="_blank" rel="noopener">
+                <strong>CERT-FR</strong>
+                <small>Alertes et rapports de menace (ANSSI)</small>
+            </a>
+                    <a class="source" href="https://cyber.gouv.fr/" target="_blank" rel="noopener">
+                <strong>ANSSI</strong>
+                <small>Agence française de cybersécurité</small>
+            </a>
+                    <a class="source" href="https://www.cybermalveillance.gouv.fr/" target="_blank" rel="noopener">
+                <strong>Cybermalveillance.gouv</strong>
+                <small>Arnaques et conseils grand public</small>
+            </a>
+                    <a class="source" href="https://www.cnil.fr/fr/intelligence-artificielle" target="_blank" rel="noopener">
+                <strong>CNIL</strong>
+                <small>IA et données personnelles</small>
+            </a>
+                    <a class="source" href="https://www.enisa.europa.eu/" target="_blank" rel="noopener">
+                <strong>ENISA</strong>
+                <small>Agence européenne de cybersécurité</small>
+            </a>
+            </div>
+    <h3 class="sources__categorie">Médias français <small>(8)</small></h3>
+    <div class="sources">
+                    <a class="source" href="https://www.zataz.com/" target="_blank" rel="noopener">
+                <strong>Zataz</strong>
+                <small>Actualité cyber et fuites de données</small>
+            </a>
+                    <a class="source" href="https://www.lemagit.fr/" target="_blank" rel="noopener">
+                <strong>LeMagIT</strong>
+                <small>IT et sécurité en entreprise</small>
+            </a>
+                    <a class="source" href="https://www.lemondeinformatique.fr/" target="_blank" rel="noopener">
+                <strong>Le Monde Informatique</strong>
+                <small>Actualité IT</small>
+            </a>
+                    <a class="source" href="https://next.ink/" target="_blank" rel="noopener">
+                <strong>Next</strong>
+                <small>Numérique, droit et sécurité</small>
+            </a>
+                    <a class="source" href="https://www.numerama.com/cyberguerre/" target="_blank" rel="noopener">
+                <strong>Numerama Cyberguerre</strong>
+                <small>Rubrique cybersécurité</small>
+            </a>
+                    <a class="source" href="https://www.clubic.com/" target="_blank" rel="noopener">
+                <strong>Clubic</strong>
+                <small>High-tech et cybersécurité</small>
+            </a>
+                    <a class="source" href="https://siecledigital.fr/" target="_blank" rel="noopener">
+                <strong>Siècle Digital</strong>
+                <small>Tech et IA</small>
+            </a>
+                    <a class="source" href="https://dcod.ch/" target="_blank" rel="noopener">
+                <strong>DCOD</strong>
+                <small>Veille cyber et IA (Suisse)</small>
+            </a>
+            </div>
+    <h3 class="sources__categorie">Médias internationaux <small>(6)</small></h3>
+    <div class="sources">
+                    <a class="source" href="https://thehackernews.com/" target="_blank" rel="noopener">
+                <strong>The Hacker News</strong>
+                <small>Actualité cyber (anglais)</small>
+            </a>
+                    <a class="source" href="https://www.bleepingcomputer.com/" target="_blank" rel="noopener">
+                <strong>BleepingComputer</strong>
+                <small>Malwares et failles (anglais)</small>
+            </a>
+                    <a class="source" href="https://www.theregister.com/" target="_blank" rel="noopener">
+                <strong>The Register</strong>
+                <small>Actualité IT (anglais)</small>
+            </a>
+                    <a class="source" href="https://securityaffairs.com/" target="_blank" rel="noopener">
+                <strong>Security Affairs</strong>
+                <small>Actualité cyber (anglais)</small>
+            </a>
+                    <a class="source" href="https://therecord.media/" target="_blank" rel="noopener">
+                <strong>The Record</strong>
+                <small>Cyber et géopolitique (anglais)</small>
+            </a>
+                    <a class="source" href="https://krebsonsecurity.com/" target="_blank" rel="noopener">
+                <strong>Krebs on Security</strong>
+                <small>Enquêtes sur la cybercriminalité</small>
+            </a>
+            </div>
+    <h3 class="sources__categorie">Éditeurs et labos de recherche <small>(4)</small></h3>
+    <div class="sources">
+                    <a class="source" href="https://cloud.google.com/blog/topics/threat-intelligence" target="_blank" rel="noopener">
+                <strong>Google Threat Intelligence</strong>
+                <small>Rapports sur l&#039;IA détournée</small>
+            </a>
+                    <a class="source" href="https://www.microsoft.com/en-us/security/blog/" target="_blank" rel="noopener">
+                <strong>Microsoft Security</strong>
+                <small>Blog et rapports annuels</small>
+            </a>
+                    <a class="source" href="https://www.anthropic.com/news" target="_blank" rel="noopener">
+                <strong>Anthropic</strong>
+                <small>Rapports sur les usages malveillants</small>
+            </a>
+                    <a class="source" href="https://research.checkpoint.com/" target="_blank" rel="noopener">
+                <strong>Check Point Research</strong>
+                <small>Analyses de malwares</small>
+            </a>
+            </div>
+    <h3 class="sources__categorie">Référentiels <small>(2)</small></h3>
+    <div class="sources">
+                    <a class="source" href="https://genai.owasp.org/" target="_blank" rel="noopener">
+                <strong>OWASP GenAI Security</strong>
+                <small>Top 10 des risques des LLM et agents IA</small>
+            </a>
+                    <a class="source" href="https://atlas.mitre.org/" target="_blank" rel="noopener">
+                <strong>MITRE ATLAS</strong>
+                <small>Techniques d&#039;attaque contre les IA</small>
+            </a>
+            </div>
+    <h3 class="sources__categorie">Podcast <small>(1)</small></h3>
+    <div class="sources">
+                    <a class="source" href="https://www.nolimitsecu.fr/" target="_blank" rel="noopener">
+                <strong>NoLimitSecu</strong>
+                <small>Podcast français sur la cybersécurité</small>
+            </a>
+            </div>
+
+<!-- 3. Les actualités, du plus récent au plus ancien -->
+<h2>Les actualités</h2>
+<p class="discret">Chaque actualité est datée et renvoie vers sa source. Filtrez par thème :</p>
+
+<!-- Boutons de filtre (gérés en JavaScript) -->
+<div class="filtres" id="filtres">
+    <button class="bouton bouton--plein" data-filtre="tous">Tout (19)</button>
+            <button class="bouton" data-filtre="attaque">
+            🗡️ L&#039;IA qui attaque (10)
+        </button>
+            <button class="bouton" data-filtre="defense">
+            🛡️ L&#039;IA qui défend (5)
+        </button>
+            <button class="bouton" data-filtre="cadre">
+            ⚖️ Règles &amp; analyses (4)
+        </button>
+    </div>
+
+<div class="actus">
+                                    <p class="actus__mois">Novembre 2026</p>
+                    
+        <article class="actu actu--attaque" data-theme="attaque">
+            <div class="actu__date">
+                <b>20</b>
+                <small>11/2026</small>
+            </div>
+            <div class="actu__corps">
+                <span class="actu__theme">
+                    🗡️ L&#039;IA qui attaque                </span>
+                <h3>La Commission européenne victime d&#039;une cyberattaque assistée par IA</h3>
+                <p>Détectée le 22 octobre, l&#039;attaque utilisait un outil d&#039;IA accessible au grand public. La Commission a déconnecté plusieurs applications par précaution. Pas de preuve de fuite massive de données ni de demande de rançon ; l&#039;auteur et l&#039;outil n&#039;ont pas été dévoilés.</p>
+                <a href="http://french.people.com.cn/International/n3/2026/1120/c31356-20521251.html" target="_blank" rel="noopener">
+                    Source : Le Quotidien du Peuple (dépêche Xinhua) ↗
+                </a>
+                                    <!-- Autres sources qui confirment l'information (recoupement) -->
+                    <p class="actu__autres">
+                        Voir aussi :
+                                                                                <a href="https://www.ouest-france.fr/societe/cyberattaque/la-commission-europeenne-a-ete-la-cible-dune-cyberattaque-assistee-par-lintelligence-artificielle-en-octobre-3a59bd10-e412-11f1-a3b1-0c6de532ce7d" target="_blank" rel="noopener">Ouest-France ↗</a>
+                                            </p>
+                            </div>
+        </article>
+                                <p class="actus__mois">Octobre 2026</p>
+                    
+        <article class="actu actu--attaque" data-theme="attaque">
+            <div class="actu__date">
+                <b>13</b>
+                <small>10/2026</small>
+            </div>
+            <div class="actu__corps">
+                <span class="actu__theme">
+                    🗡️ L&#039;IA qui attaque                </span>
+                <h3>Les deepfakes liés à environ 40 milliards de dollars de fraude</h3>
+                <p>Selon un rapport d&#039;identifAI, la vidéo truquée (42,7 %) et le clonage de voix (21,9 %) dominent les fraudes. Exemple connu : à Hong Kong, un employé a viré 25,6 M$ après une visio où tous les participants, dont le directeur financier, étaient des deepfakes.</p>
+                <a href="https://securityboulevard.com/2026/10/report-deepfakes-are-driving-40b-of-fraudulent-transactions/" target="_blank" rel="noopener">
+                    Source : Security Boulevard ↗
+                </a>
+                            </div>
+        </article>
+                    
+        <article class="actu actu--attaque" data-theme="attaque">
+            <div class="actu__date">
+                <b>06</b>
+                <small>10/2026</small>
+            </div>
+            <div class="actu__corps">
+                <span class="actu__theme">
+                    🗡️ L&#039;IA qui attaque                </span>
+                <h3>Corée du Sud : des banques piratées, peut-être avec des agents IA</h3>
+                <p>Le président sud-coréen évoque des signes d&#039;utilisation de l&#039;IA dans les attaques contre plusieurs grandes banques (Shinhan, KB Kookmin…), avec fuite de données clients. La police ouvre une enquête ; les outils IA utilisés ne sont pas encore connus.</p>
+                <a href="https://news.slashdot.org/story/26/10/07/0313242/south-korea-says-ai-agents-may-have-been-used-to-hack-the-countrys-banks" target="_blank" rel="noopener">
+                    Source : Slashdot (d&#039;après Reuters et Yonhap) ↗
+                </a>
+                            </div>
+        </article>
+                    
+        <article class="actu actu--cadre" data-theme="cadre">
+            <div class="actu__date">
+                <b>01</b>
+                <small>10/2026</small>
+            </div>
+            <div class="actu__corps">
+                <span class="actu__theme">
+                    ⚖️ Règles &amp; analyses                </span>
+                <h3>Microsoft Digital Defense Report 2026</h3>
+                <p>Le rapport annuel de Microsoft (juillet 2025 à juin 2026) confirme des attaques automatisées réelles. Le phishing représente 23 % des intrusions étudiées (contre 7 % avant) et une faille est souvent exploitée moins de 24 h après sa publication. Environ 40 000 CVE ont été publiées au 1er semestre 2026.</p>
+                <a href="https://www.techtimes.com/articles/328467/20261002/microsoft-2026-security-report-autonomous-ransomware-has-hacked-real-organizations.htm" target="_blank" rel="noopener">
+                    Source : Tech Times ↗
+                </a>
+                            </div>
+        </article>
+                                <p class="actus__mois">Septembre 2026</p>
+                    
+        <article class="actu actu--defense" data-theme="defense">
+            <div class="actu__date">
+                <b>24</b>
+                <small>09/2026</small>
+            </div>
+            <div class="actu__corps">
+                <span class="actu__theme">
+                    🛡️ L&#039;IA qui défend                </span>
+                <h3>Microsoft Defender détecte les agents IA installés sur les postes</h3>
+                <p>Microsoft ajoute à Defender l&#039;inventaire des agents IA locaux sur les ordinateurs des salariés, des explications générées par IA pour les e-mails suspects, et le blocage des envois de données sensibles vers des outils IA non autorisés (« shadow AI »).</p>
+                <a href="https://www.microsoft.com/en-us/security/blog/2026/09/24/whats-new-in-microsoft-security-september-2026/" target="_blank" rel="noopener">
+                    Source : Microsoft Security Blog ↗
+                </a>
+                            </div>
+        </article>
+                    
+        <article class="actu actu--defense" data-theme="defense">
+            <div class="actu__date">
+                <b>02</b>
+                <small>09/2026</small>
+            </div>
+            <div class="actu__corps">
+                <span class="actu__theme">
+                    🛡️ L&#039;IA qui défend                </span>
+                <h3>CrowdStrike présente son « SOC agentique »</h3>
+                <p>Plusieurs agents IA (Charlotte AI) enquêtent ensemble sur les alertes : postes de travail, identités, cloud, réseau. Le SOC surveille aussi les attaques contre les IA de l&#039;entreprise (injection de prompt, fuite de données via un assistant). Annonce d&#039;un éditeur : à lire avec recul.</p>
+                <a href="https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-unveils-next-evolution-agentic-soc" target="_blank" rel="noopener">
+                    Source : CrowdStrike (communiqué) ↗
+                </a>
+                                    <!-- Autres sources qui confirment l'information (recoupement) -->
+                    <p class="actu__autres">
+                        Voir aussi :
+                                                                                <a href="https://www.crowdstrike.com/en-us/blog/crowdstrike-delivers-next-evolution-of-agentic-soc/" target="_blank" rel="noopener">Blog CrowdStrike ↗</a>
+                                            </p>
+                            </div>
+        </article>
+                                <p class="actus__mois">Juillet 2026</p>
+                    
+        <article class="actu actu--attaque" data-theme="attaque">
+            <div class="actu__date">
+                <b>06</b>
+                <small>07/2026</small>
+            </div>
+            <div class="actu__corps">
+                <span class="actu__theme">
+                    🗡️ L&#039;IA qui attaque                </span>
+                <h3>JadePuffer : première attaque par rançongiciel exécutée par un agent IA</h3>
+                <p>Sysdig décrit une attaque où un agent IA a fait la partie technique : entrée par une faille de Langflow, accès à une base MySQL, chiffrement de plus de 1 300 enregistrements et note de rançon. Mais un humain avait choisi la victime et fourni les identifiants.</p>
+                <a href="https://techcrunch.com/2026/07/06/the-first-ai-run-ransomware-attack-still-needed-a-human/" target="_blank" rel="noopener">
+                    Source : TechCrunch ↗
+                </a>
+                                    <!-- Autres sources qui confirment l'information (recoupement) -->
+                    <p class="actu__autres">
+                        Voir aussi :
+                                                                                <a href="https://www.forbes.com/sites/jonmarkman/2026/07/07/the-first-ransomware-attack-run-from-start-to-finish-by-an-ai-agent/" target="_blank" rel="noopener">Forbes ↗</a>
+                                            </p>
+                            </div>
+        </article>
+                    
+        <article class="actu actu--attaque" data-theme="attaque">
+            <div class="actu__date">
+                <b>01</b>
+                <small>07/2026</small>
+            </div>
+            <div class="actu__corps">
+                <span class="actu__theme">
+                    🗡️ L&#039;IA qui attaque                </span>
+                <h3>Un rançongiciel « dans le navigateur » généré avec DeepSeek</h3>
+                <p>Check Point analyse environ 3 000 fichiers attribués à DeepSeek, dont 1 383 malveillants. L&#039;un d&#039;eux contient une technique de rançongiciel qui chiffre les fichiers via une API de Chromium, sans installer de programme. Testé sur Windows, macOS, Linux et Android, mais pas encore vu dans une vraie attaque.</p>
+                <a href="https://thehackernews.com/2026/07/ai-generated-browser-ransomware-abuses.html" target="_blank" rel="noopener">
+                    Source : The Hacker News ↗
+                </a>
+                            </div>
+        </article>
+                                <p class="actus__mois">Mai 2026</p>
+                    
+        <article class="actu actu--defense" data-theme="defense">
+            <div class="actu__date">
+                <b>22</b>
+                <small>05/2026</small>
+            </div>
+            <div class="actu__corps">
+                <span class="actu__theme">
+                    🛡️ L&#039;IA qui défend                </span>
+                <h3>Glasswing : plus de 10 000 failles graves trouvées en quelques semaines</h3>
+                <p>Premier bilan : une cinquantaine de partenaires ont trouvé plus de 10 000 vulnérabilités graves ou critiques. Sur 1 752 résultats vérifiés par des experts, 90,6 % étaient de vraies failles. Le vrai défi devient la vitesse de correction : seules 75 des 530 failles signalées étaient déjà corrigées.</p>
+                <a href="https://www.anthropic.com/news/glasswing-initial-update" target="_blank" rel="noopener">
+                    Source : Anthropic ↗
+                </a>
+                            </div>
+        </article>
+                    
+        <article class="actu actu--cadre" data-theme="cadre">
+            <div class="actu__date">
+                <b>04</b>
+                <small>05/2026</small>
+            </div>
+            <div class="actu__corps">
+                <span class="actu__theme">
+                    ⚖️ Règles &amp; analyses                </span>
+                <h3>Rapport d&#039;activité 2025 de l&#039;ANSSI</h3>
+                <p>L&#039;ANSSI recense 3 586 événements de sécurité en 2025 (-22 % par rapport à 2024) et 1 366 incidents (stable). Un bon repère pour situer la menace en France, avec ou sans IA.</p>
+                <a href="https://cyber.gouv.fr/actualites/publication-du-rapport-dactivite-2025-de-lanssi/" target="_blank" rel="noopener">
+                    Source : ANSSI ↗
+                </a>
+                            </div>
+        </article>
+                                <p class="actus__mois">Avril 2026</p>
+                    
+        <article class="actu actu--defense" data-theme="defense">
+            <div class="actu__date">
+                <b>07</b>
+                <small>04/2026</small>
+            </div>
+            <div class="actu__corps">
+                <span class="actu__theme">
+                    🛡️ L&#039;IA qui défend                </span>
+                <h3>Project Glasswing : les géants de la tech s&#039;allient pour corriger les failles</h3>
+                <p>Anthropic s&#039;associe à AWS, Apple, Google, Microsoft, Cisco, CrowdStrike, NVIDIA, la Linux Foundation… Son modèle non publié Claude Mythos Preview aurait trouvé des milliers de failles graves dans tous les grands systèmes d&#039;exploitation et navigateurs. Le but : corriger avant que des attaquants aient les mêmes capacités.</p>
+                <a href="https://www.anthropic.com/glasswing" target="_blank" rel="noopener">
+                    Source : Anthropic ↗
+                </a>
+                                    <!-- Autres sources qui confirment l'information (recoupement) -->
+                    <p class="actu__autres">
+                        Voir aussi :
+                                                                                <a href="https://thenewstack.io/anthropic-glasswing-mythos-cybersecurity/" target="_blank" rel="noopener">The New Stack ↗</a>
+                                            </p>
+                            </div>
+        </article>
+                                <p class="actus__mois">Février 2026</p>
+                    
+        <article class="actu actu--defense" data-theme="defense">
+            <div class="actu__date">
+                <b>20</b>
+                <small>02/2026</small>
+            </div>
+            <div class="actu__corps">
+                <span class="actu__theme">
+                    🛡️ L&#039;IA qui défend                </span>
+                <h3>Claude Code Security : une IA qui cherche les failles dans le code</h3>
+                <p>Anthropic lance un outil qui analyse le code source, trouve des vulnérabilités et propose des correctifs, toujours validés par un humain. Avec son modèle Opus 4.6, l&#039;équipe dit avoir trouvé plus de 500 failles dans des projets open source utilisés en production.</p>
+                <a href="https://www.anthropic.com/news/claude-code-security" target="_blank" rel="noopener">
+                    Source : Anthropic ↗
+                </a>
+                                    <!-- Autres sources qui confirment l'information (recoupement) -->
+                    <p class="actu__autres">
+                        Voir aussi :
+                                                                                <a href="https://securityaffairs.com/188358/ai/anthropic-unveils-claude-code-security-to-detect-and-fix-code-bugs.html" target="_blank" rel="noopener">Security Affairs ↗</a>
+                                            </p>
+                            </div>
+        </article>
+                    
+        <article class="actu actu--attaque" data-theme="attaque">
+            <div class="actu__date">
+                <b>12</b>
+                <small>02/2026</small>
+            </div>
+            <div class="actu__corps">
+                <span class="actu__theme">
+                    🗡️ L&#039;IA qui attaque                </span>
+                <h3>Google : les attaquants essaient de « copier » les IA</h3>
+                <p>Nouveau rapport du GTIG : hausse des attaques par « distillation » (extraire le savoir d&#039;un modèle), dont une campagne de plus de 100 000 requêtes visant Gemini. Des groupes étatiques (Corée du Nord, Iran, Chine, Russie) utilisent l&#039;IA pour le phishing et le code, sans toutefois obtenir de capacité « révolutionnaire ».</p>
+                <a href="https://cloud.google.com/blog/topics/threat-intelligence/distillation-experimentation-integration-ai-adversarial-use" target="_blank" rel="noopener">
+                    Source : Google Threat Intelligence ↗
+                </a>
+                            </div>
+        </article>
+                    
+        <article class="actu actu--cadre" data-theme="cadre">
+            <div class="actu__date">
+                <b>04</b>
+                <small>02/2026</small>
+            </div>
+            <div class="actu__corps">
+                <span class="actu__theme">
+                    ⚖️ Règles &amp; analyses                </span>
+                <h3>L&#039;ANSSI publie sa synthèse de la menace « IA générative » 2025</h3>
+                <p>Pour l&#039;ANSSI, aucune IA n&#039;a encore réussi à mener seule toutes les étapes d&#039;une attaque, et elle n&#039;a pas connaissance de cyberattaque menée avec l&#039;IA contre des acteurs français. Elle alerte en revanche sur les IA prises pour cibles : empoisonnement de modèles, « slopsquatting » (faux paquets inventés par l&#039;IA) et failles des agents MCP.</p>
+                <a href="https://cyber.gouv.fr/actualites/synthese-de-la-menace-sur-lia-generative-face-aux-attaques-informatiques/" target="_blank" rel="noopener">
+                    Source : ANSSI / CERT-FR ↗
+                </a>
+                                    <!-- Autres sources qui confirment l'information (recoupement) -->
+                    <p class="actu__autres">
+                        Voir aussi :
+                                                                                <a href="https://www.cert.ssi.gouv.fr/uploads/CERTFR-2026-CTI-001.pdf" target="_blank" rel="noopener">Rapport complet (PDF) ↗</a>
+                                                    ·                            <a href="https://www.lemondeinformatique.fr/actualites/lire-l-anssi-livre-son-bilan-de-la-menace-ia-en-2025-99262.html" target="_blank" rel="noopener">Le Monde Informatique ↗</a>
+                                                    ·                            <a href="https://www.clubic.com/actualite-599041-de-nombreux-groupes-de-hackers-exploitent-l-ia-generative-pour-leurs-cyberattaques-confirme-l-anssi.html" target="_blank" rel="noopener">Clubic ↗</a>
+                                            </p>
+                            </div>
+        </article>
+                    
+        <article class="actu actu--attaque" data-theme="attaque">
+            <div class="actu__date">
+                <b>03</b>
+                <small>02/2026</small>
+            </div>
+            <div class="actu__corps">
+                <span class="actu__theme">
+                    🗡️ L&#039;IA qui attaque                </span>
+                <h3>OpenClaw : l&#039;assistant IA personnel devient une faille de sécurité</h3>
+                <p>L&#039;agent IA open source OpenClaw (ex-Clawdbot / Moltbot) publie 3 alertes graves en 3 jours, dont une exécution de code à distance en un clic. Koi Security trouve 341 « skills » malveillantes dans sa boutique d&#039;extensions. Les agents IA qui ont accès à notre ordinateur deviennent eux-mêmes des cibles.</p>
+                <a href="https://www.theregister.com/2026/02/03/openclaw_security_problems/" target="_blank" rel="noopener">
+                    Source : The Register ↗
+                </a>
+                                    <!-- Autres sources qui confirment l'information (recoupement) -->
+                    <p class="actu__autres">
+                        Voir aussi :
+                                                                                <a href="https://blogs.cisco.com/ai/personal-ai-agents-like-openclaw-are-a-security-nightmare" target="_blank" rel="noopener">Cisco ↗</a>
+                                            </p>
+                            </div>
+        </article>
+                    
+        <article class="actu actu--cadre" data-theme="cadre">
+            <div class="actu__date">
+                <b>03</b>
+                <small>02/2026</small>
+            </div>
+            <div class="actu__corps">
+                <span class="actu__theme">
+                    ⚖️ Règles &amp; analyses                </span>
+                <h3>Perquisition dans les locaux de X à Paris</h3>
+                <p>Dans le cadre de l&#039;enquête (images pédocriminelles, deepfakes), le parquet de Paris perquisitionne les bureaux français de X, avec le soutien d&#039;Europol. Elon Musk et l&#039;ex-directrice Linda Yaccarino sont convoqués pour une audition libre le 20 avril 2026.</p>
+                <a href="https://www.pbs.org/newshour/world/paris-prosecutors-raid-x-offices-as-part-of-investigation-over-child-abuse-images-deepfakes" target="_blank" rel="noopener">
+                    Source : PBS / Associated Press ↗
+                </a>
+                            </div>
+        </article>
+                                <p class="actus__mois">Janvier 2026</p>
+                    
+        <article class="actu actu--attaque" data-theme="attaque">
+            <div class="actu__date">
+                <b>05</b>
+                <small>01/2026</small>
+            </div>
+            <div class="actu__corps">
+                <span class="actu__theme">
+                    🗡️ L&#039;IA qui attaque                </span>
+                <h3>Scandale des deepfakes générés par Grok sur X</h3>
+                <p>Des utilisateurs de X demandent à l&#039;IA Grok de « dénuder » des photos de femmes, et parfois de mineurs, sans leur accord. Le parquet de Paris élargit son enquête sur X et le gouvernement saisit l&#039;Arcom. En France, ce montage sexuel non consenti est puni de 2 ans de prison et 60 000 € d&#039;amende.</p>
+                <a href="https://siecledigital.fr/2026/01/05/grok-au-coeur-dun-scandale-de-deepfakes-sur-x/" target="_blank" rel="noopener">
+                    Source : Siècle Digital ↗
+                </a>
+                                    <!-- Autres sources qui confirment l'information (recoupement) -->
+                    <p class="actu__autres">
+                        Voir aussi :
+                                                                                <a href="https://next.ink/217331/vague-massive-de-deepfakes-generes-par-grok-la-justice-francaise-etend-son-enquete/" target="_blank" rel="noopener">Next ↗</a>
+                                                    ·                            <a href="https://securityaffairs.com/186460/ai/french-authorities-investigate-ai-undressing-deepfakes-on-x.html" target="_blank" rel="noopener">Security Affairs ↗</a>
+                                            </p>
+                            </div>
+        </article>
+                                <p class="actus__mois">Novembre 2025</p>
+                    
+        <article class="actu actu--attaque" data-theme="attaque">
+            <div class="actu__date">
+                <b>13</b>
+                <small>11/2025</small>
+            </div>
+            <div class="actu__corps">
+                <span class="actu__theme">
+                    🗡️ L&#039;IA qui attaque                </span>
+                <h3>Première campagne d&#039;espionnage menée en grande partie par une IA</h3>
+                <p>Anthropic révèle qu&#039;un groupe soutenu par l&#039;État chinois a détourné son outil Claude Code pour viser une trentaine de cibles (entreprises tech, banques, chimie, administrations), avec quelques réussites. L&#039;IA a réalisé 80 à 90 % du travail, l&#039;humain n&#039;intervenant qu&#039;à 4 à 6 moments clés.</p>
+                <a href="https://www.anthropic.com/news/disrupting-AI-espionage" target="_blank" rel="noopener">
+                    Source : Anthropic ↗
+                </a>
+                            </div>
+        </article>
+                    
+        <article class="actu actu--attaque" data-theme="attaque">
+            <div class="actu__date">
+                <b>05</b>
+                <small>11/2025</small>
+            </div>
+            <div class="actu__corps">
+                <span class="actu__theme">
+                    🗡️ L&#039;IA qui attaque                </span>
+                <h3>Google repère des malwares qui utilisent l&#039;IA pendant l&#039;attaque</h3>
+                <p>Le Google Threat Intelligence Group (GTIG) observe des groupes liés à la Corée du Nord, l&#039;Iran et la Chine qui utilisent l&#039;IA pour la reconnaissance, le phishing et le vol de données. Il décrit aussi des malwares (comme PROMPTFLUX) qui appellent une IA pour générer des scripts et modifier leur propre code en cours d&#039;exécution.</p>
+                <a href="https://blog.google/technology/safety-security/gtig-report-ai-malware/" target="_blank" rel="noopener">
+                    Source : Google (blog officiel) ↗
+                </a>
+                                    <!-- Autres sources qui confirment l'information (recoupement) -->
+                    <p class="actu__autres">
+                        Voir aussi :
+                                                                                <a href="https://thehackernews.com/2025/11/google-uncovers-promptflux-malware-that.html" target="_blank" rel="noopener">The Hacker News ↗</a>
+                                                    ·                            <a href="https://www.theregister.com/2025/11/05/attackers_experiment_with_gemini_ai/" target="_blank" rel="noopener">The Register ↗</a>
+                                            </p>
+                            </div>
+        </article>
+    </div>
+
+<!-- 4. Synthèse -->
+<h2>Ma synthèse</h2>
+<div class="grille-3">
+            <div class="carte">
+            <span class="carte__icone">🗡️</span>
+            <strong>L&#039;IA accélère les attaques</strong>
+            <small>En un an, on est passé de l&#039;IA « assistant » (écrire un phishing) à des agents qui enchaînent eux-mêmes les étapes (espionnage révélé par Anthropic, JadePuffer). Mais un humain reste encore aux commandes.</small>
+        </div>
+            <div class="carte">
+            <span class="carte__icone">🎭</span>
+            <strong>La confiance est attaquée</strong>
+            <small>Avec les deepfakes et le clonage de voix, voir ou entendre quelqu&#039;un ne suffit plus à prouver son identité. Il faut des procédures de vérification (rappel, double validation).</small>
+        </div>
+            <div class="carte">
+            <span class="carte__icone">🛡️</span>
+            <strong>L&#039;IA renforce aussi la défense</strong>
+            <small>Les défenseurs utilisent les mêmes outils : recherche de failles à grande échelle (Glasswing), SOC agentiques, analyse automatique des e-mails. La course se joue sur la vitesse de correction.</small>
+        </div>
+            <div class="carte">
+            <span class="carte__icone">🎯</span>
+            <strong>Les IA deviennent des cibles</strong>
+            <small>Agents mal protégés (OpenClaw), extensions piégées, empoisonnement de modèles, fuite de données via les assistants : sécuriser l&#039;IA elle-même est un nouveau métier.</small>
+        </div>
+    </div>
+
+<div class="bandeau">Réponse à la problématique : l&#039;IA est les deux à la fois. Elle ne crée pas de nouvelles attaques magiques, mais elle les rend plus rapides, moins chères et plus crédibles. Celui qui gagne est celui qui l&#039;utilise le mieux et le plus vite, et l&#039;humain reste indispensable pour décider et vérifier.</div>
+
+<h2>Ce que ça change pour moi, futur développeur</h2>
+<ul class="liste">
+            <li>Relire et tester le code généré par l&#039;IA, ne jamais le copier « les yeux fermés ».</li>
+            <li>Vérifier que les bibliothèques proposées par l&#039;IA existent vraiment (risque de slopsquatting).</li>
+            <li>Ne jamais mettre de mots de passe, clés API ou données personnelles dans un prompt.</li>
+            <li>Appliquer les bases : requêtes préparées (PDO), échappement des sorties (htmlspecialchars), MFA.</li>
+    </ul>
+</main>
+
+<footer class="pied">
+    <div class="conteneur pied__contenu">
+        <p>© 2026 Kylian Oulmou · Étudiant en BTS SIO · option SLAM</p>
+        <!-- Rempli par le JavaScript : nombre de lieux visités -->
+        <p class="progression" id="progression">🏆 Lieux visités : 0 / 6</p>
+        <p>
+            <a href="https://www.linkedin.com/in/kylian-oulmou-09997327a/" target="_blank" rel="noopener">LinkedIn</a> ·
+            <a href="https://github.com/kylian-olm" target="_blank" rel="noopener">GitHub</a> ·
+            <a href="contact.html">Contact</a>
+        </p>
+    </div>
+</footer>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KLN Car · Kylian Oulmou</title>
+    <meta name="description" content="Portfolio de Kylian Oulmou, étudiant en BTS SIO SLAM en recherche de stage.">
+    <!-- Polices Google : une police « pixel » pour les titres, une police lisible pour le texte -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<!-- La classe du body change la couleur principale selon la page -->
+<body class="theme-projets" data-page="projet">
+
+<header class="entete">
+    <div class="conteneur entete__contenu">
+        <a href="index.html" class="logo">
+            <span class="logo__carre">KO</span>
+            <span class="logo__nom">Kylian Oulmou</span>
+        </a>
+
+        <!-- Bouton visible seulement sur mobile (géré en JavaScript) -->
+        <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+
+        <nav class="menu" id="menu">
+                            <a href="profil.html"
+                   class="">
+                    👕 Profil                </a>
+                            <a href="parcours.html"
+                   class="">
+                    🏟️ Parcours                </a>
+                            <a href="competences.html"
+                   class="">
+                    🥊 Compétences                </a>
+                            <a href="projets.html"
+                   class="actif">
+                    🕹️ Projets                </a>
+                            <a href="veille.html"
+                   class="">
+                    📡 Veille                </a>
+                            <a href="contact.html"
+                   class="">
+                    📝 Contact                </a>
+                    </nav>
+    </div>
+</header>
+
+<main class="conteneur">
+<p><a class="retour" href="projets.html">← Retour aux niveaux</a></p>
+
+<article class="projet" style="--couleur: #a855f7">
+    <p class="surtitre">2026 · Projet personnel · réalisé seul</p>
+    <h1 class="titre-page">KLN Car</h1>
+    <p class="projet__resume">Site vitrine de location de voitures de luxe.</p>
+    <p>Site d&#039;une agence fictive de location de voitures haut de gamme. Le visiteur parcourt la flotte, filtre les véhicules, consulte une fiche détaillée puis contacte l&#039;agence ou crée son compte.</p>
+
+    <h2>Fonctionnalités</h2>
+    <ul class="liste">
+                    <li>Page d&#039;accueil avec carrousel des véhicules phares</li>
+                    <li>Catalogue filtrable en JavaScript (marque, catégorie, prix maximum)</li>
+                    <li>Fiches véhicules : galerie, prix par jour, caractéristiques</li>
+                    <li>Pages contact, connexion et inscription</li>
+                    <li>Design responsive (ordinateur, tablette, mobile)</li>
+            </ul>
+
+    <h2>Technologies</h2>
+    <div class="etiquettes">
+                    <span class="etiquette">HTML5</span>
+                    <span class="etiquette">CSS3</span>
+                    <span class="etiquette">Bootstrap 5</span>
+                    <span class="etiquette">JavaScript</span>
+            </div>
+
+            <h2>Captures</h2>
+        <div class="galerie">
+                            <figure>
+                    <a href="assets/img/kln-car/accueil.jpg" target="_blank" rel="noopener">
+                        <img src="assets/img/kln-car/accueil.jpg" alt="Accueil" loading="lazy">
+                    </a>
+                    <figcaption>Accueil</figcaption>
+                </figure>
+                            <figure>
+                    <a href="assets/img/kln-car/accueil-vehicules.jpg" target="_blank" rel="noopener">
+                        <img src="assets/img/kln-car/accueil-vehicules.jpg" alt="Carrousel des véhicules" loading="lazy">
+                    </a>
+                    <figcaption>Carrousel des véhicules</figcaption>
+                </figure>
+                            <figure>
+                    <a href="assets/img/kln-car/voitures.jpg" target="_blank" rel="noopener">
+                        <img src="assets/img/kln-car/voitures.jpg" alt="Catalogue et filtres" loading="lazy">
+                    </a>
+                    <figcaption>Catalogue et filtres</figcaption>
+                </figure>
+                            <figure>
+                    <a href="assets/img/kln-car/detail.jpg" target="_blank" rel="noopener">
+                        <img src="assets/img/kln-car/detail.jpg" alt="Fiche véhicule" loading="lazy">
+                    </a>
+                    <figcaption>Fiche véhicule</figcaption>
+                </figure>
+                            <figure>
+                    <a href="assets/img/kln-car/connexion.jpg" target="_blank" rel="noopener">
+                        <img src="assets/img/kln-car/connexion.jpg" alt="Connexion" loading="lazy">
+                    </a>
+                    <figcaption>Connexion</figcaption>
+                </figure>
+                    </div>
+    
+    <div class="boutons">
+                    <a class="bouton" href="https://kylian-olm.github.io/klnforreal/" target="_blank" rel="noopener">Voir le site en ligne ↗</a>
+                    <a class="bouton" href="https://github.com/kylian-olm/klnforreal" target="_blank" rel="noopener">Code sur GitHub ↗</a>
+            </div>
+</article>
+</main>
+
+<footer class="pied">
+    <div class="conteneur pied__contenu">
+        <p>© 2026 Kylian Oulmou · Étudiant en BTS SIO · option SLAM</p>
+        <!-- Rempli par le JavaScript : nombre de lieux visités -->
+        <p class="progression" id="progression">🏆 Lieux visités : 0 / 6</p>
+        <p>
+            <a href="https://www.linkedin.com/in/kylian-oulmou-09997327a/" target="_blank" rel="noopener">LinkedIn</a> ·
+            <a href="https://github.com/kylian-olm" target="_blank" rel="noopener">GitHub</a> ·
+            <a href="contact.html">Contact</a>
+        </p>
+    </div>
+</footer>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>

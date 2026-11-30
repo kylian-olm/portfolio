@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Stade · Parcours · Kylian Oulmou</title>
+    <meta name="description" content="Portfolio de Kylian Oulmou, étudiant en BTS SIO SLAM en recherche de stage.">
+    <!-- Polices Google : une police « pixel » pour les titres, une police lisible pour le texte -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<!-- La classe du body change la couleur principale selon la page -->
+<body class="theme-parcours" data-page="parcours">
+
+<header class="entete">
+    <div class="conteneur entete__contenu">
+        <a href="index.html" class="logo">
+            <span class="logo__carre">KO</span>
+            <span class="logo__nom">Kylian Oulmou</span>
+        </a>
+
+        <!-- Bouton visible seulement sur mobile (géré en JavaScript) -->
+        <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+
+        <nav class="menu" id="menu">
+                            <a href="profil.html"
+                   class="">
+                    👕 Profil                </a>
+                            <a href="parcours.html"
+                   class="actif">
+                    🏟️ Parcours                </a>
+                            <a href="competences.html"
+                   class="">
+                    🥊 Compétences                </a>
+                            <a href="projets.html"
+                   class="">
+                    🕹️ Projets                </a>
+                            <a href="veille.html"
+                   class="">
+                    📡 Veille                </a>
+                            <a href="contact.html"
+                   class="">
+                    📝 Contact                </a>
+                    </nav>
+    </div>
+</header>
+
+<main class="conteneur">
+<h1 class="titre-page">🏟️ Le Stade <small>Parcours</small></h1>
+
+<!-- Tableau des scores : count() compte les éléments d'un tableau -->
+<div class="score">
+    <div><small>SAISONS</small><b>2</b></div>
+    <div><small>MATCHS PRO</small><b>3</b></div>
+    <div><small>OBJECTIF</small><b>STAGE</b></div>
+</div>
+
+<h2>Saisons · Formations</h2>
+<ul class="frise">
+            <li class="en-cours">
+            <strong>BTS SIO — Services Informatiques aux Organisations (option SLAM)</strong>
+            <span>H3 Hitema · Paris 15</span>
+            <small>09/2025 — en cours <span class="direct">EN DIRECT</span></small>
+        </li>
+            <li class="">
+            <strong>Baccalauréat STMG</strong>
+            <span>Lycée Emmanuel Mounier · Châtenay-Malabry</span>
+            <small>09/2021 — 07/2024 </small>
+        </li>
+    </ul>
+
+<h2>Matchs joués · Expériences</h2>
+<div class="matchs">
+            <article class="match">
+            <div class="match__entete">
+                <span>KYLIAN</span>
+                <span class="match__vs">VS</span>
+                <span>ALGONIS</span>
+            </div>
+            <div class="match__corps">
+                <h3>Technicien support informatique</h3>
+                <p class="discret">
+                    <span class="etiquette">Stage</span>
+                    Ivry-sur-Seine · 03/2026 — 04/2026                </p>
+                <ul class="liste">
+                                            <li>Suivi régulier des tickets d&#039;incidents pour un service client efficace et rapide</li>
+                                            <li>Assistance aux utilisateurs sur les problèmes matériels et logiciels</li>
+                                            <li>Installation, configuration et mise à jour du matériel, des périphériques et des logiciels</li>
+                                            <li>Préparation et vérification des postes avant livraison</li>
+                                    </ul>
+            </div>
+        </article>
+            <article class="match">
+            <div class="match__entete">
+                <span>KYLIAN</span>
+                <span class="match__vs">VS</span>
+                <span>DARTY</span>
+            </div>
+            <div class="match__corps">
+                <h3>Vendeur électroménager / high-tech</h3>
+                <p class="discret">
+                    <span class="etiquette">CDD</span>
+                    Châtillon · 07/2025 — 09/2025                </p>
+                <ul class="liste">
+                                            <li>Conseil personnalisé et accompagnement des clients dans leurs achats</li>
+                                            <li>Mise en place de promotions pour dynamiser les ventes</li>
+                                            <li>Mise en rayon selon les techniques de merchandising, étiquetage</li>
+                                            <li>Participation aux inventaires</li>
+                                    </ul>
+            </div>
+        </article>
+            <article class="match">
+            <div class="match__entete">
+                <span>KYLIAN</span>
+                <span class="match__vs">VS</span>
+                <span>HôPITAL GUSTAVE ROUSSY</span>
+            </div>
+            <div class="match__corps">
+                <h3>Magasinier</h3>
+                <p class="discret">
+                    <span class="etiquette">CDD</span>
+                    Villejuif · 05/2025 — 06/2025                </p>
+                <ul class="liste">
+                                            <li>Réception des marchandises et contrôle de conformité (bons de commande / livraison)</li>
+                                            <li>Préparation des commandes en respectant délais et exigences</li>
+                                            <li>Rangement des zones de stockage</li>
+                                            <li>Coordination avec les acteurs de la chaîne logistique</li>
+                                    </ul>
+            </div>
+        </article>
+    </div>
+</main>
+
+<footer class="pied">
+    <div class="conteneur pied__contenu">
+        <p>© 2026 Kylian Oulmou · Étudiant en BTS SIO · option SLAM</p>
+        <!-- Rempli par le JavaScript : nombre de lieux visités -->
+        <p class="progression" id="progression">🏆 Lieux visités : 0 / 6</p>
+        <p>
+            <a href="https://www.linkedin.com/in/kylian-oulmou-09997327a/" target="_blank" rel="noopener">LinkedIn</a> ·
+            <a href="https://github.com/kylian-olm" target="_blank" rel="noopener">GitHub</a> ·
+            <a href="contact.html">Contact</a>
+        </p>
+    </div>
+</footer>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>

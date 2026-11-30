@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil · Kylian Oulmou</title>
+    <meta name="description" content="Portfolio de Kylian Oulmou, étudiant en BTS SIO SLAM en recherche de stage.">
+    <!-- Polices Google : une police « pixel » pour les titres, une police lisible pour le texte -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<!-- La classe du body change la couleur principale selon la page -->
+<body class="theme-accueil" data-page="accueil">
+
+<header class="entete">
+    <div class="conteneur entete__contenu">
+        <a href="index.html" class="logo">
+            <span class="logo__carre">KO</span>
+            <span class="logo__nom">Kylian Oulmou</span>
+        </a>
+
+        <!-- Bouton visible seulement sur mobile (géré en JavaScript) -->
+        <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+
+        <nav class="menu" id="menu">
+                            <a href="profil.html"
+                   class="">
+                    👕 Profil                </a>
+                            <a href="parcours.html"
+                   class="">
+                    🏟️ Parcours                </a>
+                            <a href="competences.html"
+                   class="">
+                    🥊 Compétences                </a>
+                            <a href="projets.html"
+                   class="">
+                    🕹️ Projets                </a>
+                            <a href="veille.html"
+                   class="">
+                    📡 Veille                </a>
+                            <a href="contact.html"
+                   class="">
+                    📝 Contact                </a>
+                    </nav>
+    </div>
+</header>
+
+<main class="conteneur">
+<section class="hero">
+    <p class="surtitre">PORTFOLIO · LEVEL SELECT</p>
+    <h1 class="hero__nom">KYLIAN OULMOU</h1>
+    <p class="hero__titre">Étudiant en BTS SIO · option SLAM</p>
+    <p class="hero__recherche">En recherche de stage alterné en développement informatique</p>
+    <p class="badge-dispo"><span class="point"></span> Stage alterné du 30/12/2026 au 19/02/2027 · 3 jours en entreprise, 2 jours en cours</p>
+</section>
+
+<h2 class="titre-section">▶ Choisissez un niveau</h2>
+
+<!-- Une carte par lieu : boucle foreach sur les données du modèle -->
+<div class="niveaux">
+            <a class="niveau niveau--profil" href="profil.html">
+            <span class="niveau__num">NIVEAU 1</span>
+            <span class="niveau__icone">👕</span>
+            <span class="niveau__nom">Le Vestiaire</span>
+            <span class="niveau__sous">Profil</span>
+            <span class="niveau__texte">Qui je suis, mes langues et mes passions.</span>
+            <span class="niveau__jouer">▶ JOUER</span>
+        </a>
+            <a class="niveau niveau--parcours" href="parcours.html">
+            <span class="niveau__num">NIVEAU 2</span>
+            <span class="niveau__icone">🏟️</span>
+            <span class="niveau__nom">Le Stade</span>
+            <span class="niveau__sous">Parcours</span>
+            <span class="niveau__texte">Mes formations et mes expériences.</span>
+            <span class="niveau__jouer">▶ JOUER</span>
+        </a>
+            <a class="niveau niveau--competences" href="competences.html">
+            <span class="niveau__num">NIVEAU 3</span>
+            <span class="niveau__icone">🥊</span>
+            <span class="niveau__nom">L&#039;Octogone</span>
+            <span class="niveau__sous">Compétences</span>
+            <span class="niveau__texte">Mes compétences, comme les stats d&#039;un combattant.</span>
+            <span class="niveau__jouer">▶ JOUER</span>
+        </a>
+            <a class="niveau niveau--projets" href="projets.html">
+            <span class="niveau__num">NIVEAU 4</span>
+            <span class="niveau__icone">🕹️</span>
+            <span class="niveau__nom">L&#039;Arcade</span>
+            <span class="niveau__sous">Projets</span>
+            <span class="niveau__texte">Mes projets, présentés comme des niveaux.</span>
+            <span class="niveau__jouer">▶ JOUER</span>
+        </a>
+            <a class="niveau niveau--veille" href="veille.html">
+            <span class="niveau__num">NIVEAU 5</span>
+            <span class="niveau__icone">📡</span>
+            <span class="niveau__nom">Le Radar</span>
+            <span class="niveau__sous">Veille</span>
+            <span class="niveau__texte">Ma veille technologique : l&#039;IA et la cybersécurité.</span>
+            <span class="niveau__jouer">▶ JOUER</span>
+        </a>
+            <a class="niveau niveau--contact" href="contact.html">
+            <span class="niveau__num">NIVEAU 6</span>
+            <span class="niveau__icone">📝</span>
+            <span class="niveau__nom">Le Mercato</span>
+            <span class="niveau__sous">Contact</span>
+            <span class="niveau__texte">Me contacter pour un stage.</span>
+            <span class="niveau__jouer">▶ JOUER</span>
+        </a>
+    </div>
+</main>
+
+<footer class="pied">
+    <div class="conteneur pied__contenu">
+        <p>© 2026 Kylian Oulmou · Étudiant en BTS SIO · option SLAM</p>
+        <!-- Rempli par le JavaScript : nombre de lieux visités -->
+        <p class="progression" id="progression">🏆 Lieux visités : 0 / 6</p>
+        <p>
+            <a href="https://www.linkedin.com/in/kylian-oulmou-09997327a/" target="_blank" rel="noopener">LinkedIn</a> ·
+            <a href="https://github.com/kylian-olm" target="_blank" rel="noopener">GitHub</a> ·
+            <a href="contact.html">Contact</a>
+        </p>
+    </div>
+</footer>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,395 @@
+/* =========================================================
+   STYLE DU PORTFOLIO
+   ========================================================= */
+
+/* ---------- 1. Variables (couleurs réutilisées partout) ---------- */
+:root {
+    --fond: #0d1021;
+    --fond-carte: #171b3d;
+    --texte: #f3f4fb;
+    --discret: #a6a9c9;
+    --bordure: rgba(255, 255, 255, 0.12);
+    --or: #ffd23f;
+    --rouge: #e63946;
+    --accent: var(--or); /* couleur principale, changée selon la page */
+}
+
+/* Chaque page a sa couleur (classe ajoutée sur <body> par le PHP) */
+.theme-parcours    { --accent: #2ec27e; }
+.theme-competences { --accent: #ff4d4d; }
+.theme-projets     { --accent: #c77dff; }
+.theme-profil      { --accent: #4cc9f0; }
+.theme-veille      { --accent: #ff9f1c; }
+.theme-contact     { --accent: #ffd23f; }
+
+/* ---------- 2. Base ---------- */
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: var(--fond);
+    color: var(--texte);
+    font-family: "Rubik", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+a { color: var(--accent); }
+img { max-width: 100%; }
+
+h1, h2, h3 { line-height: 1.2; }
+h2 {
+    font-family: "Press Start 2P", monospace;
+    font-size: 13px;
+    color: var(--accent);
+    margin: 40px 0 16px;
+}
+
+.conteneur { width: min(1100px, 100% - 32px); margin: 0 auto; }
+.discret { color: var(--discret); }
+.surtitre { font-family: "Press Start 2P", monospace; font-size: 11px; color: var(--accent); }
+
+.titre-page { font-size: clamp(28px, 5vw, 42px); margin: 40px 0 10px; }
+.titre-page small { font-size: 16px; color: var(--accent); margin-left: 8px; }
+.titre-section { text-align: center; }
+
+/* ---------- 3. En-tête et menu ---------- */
+.entete {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(13, 16, 33, 0.95);
+    border-bottom: 2px solid var(--accent);
+}
+.entete__contenu { display: flex; align-items: center; justify-content: space-between; padding: 12px 0; }
+
+.logo { display: flex; align-items: center; gap: 10px; color: var(--texte); text-decoration: none; font-weight: 800; }
+.logo__carre {
+    background: var(--rouge);
+    padding: 8px;
+    border-radius: 8px;
+    font-family: "Press Start 2P", monospace;
+    font-size: 11px;
+}
+
+.menu { display: flex; gap: 6px; }
+.menu a {
+    color: var(--texte);
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+.menu a:hover, .menu a.actif { background: var(--accent); color: var(--fond); }
+
+.burger { display: none; background: none; border: 2px solid var(--bordure); color: var(--texte); font-size: 22px; border-radius: 8px; padding: 2px 10px; cursor: pointer; }
+
+/* ---------- 4. Accueil ---------- */
+.hero { text-align: center; padding: 60px 0 20px; }
+.hero__nom {
+    font-family: "Press Start 2P", monospace;
+    font-size: clamp(26px, 6vw, 60px);
+    color: var(--or);
+    text-shadow: 4px 4px 0 var(--rouge);
+    margin: 10px 0 20px;
+}
+.hero__titre { font-size: 20px; font-weight: 600; margin: 0; }
+.hero__recherche { color: var(--discret); }
+
+.badge-dispo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: rgba(46, 194, 126, 0.15);
+    border: 1px solid #2ec27e;
+}
+.point { width: 10px; height: 10px; border-radius: 50%; background: #2ec27e; }
+
+/* Les 5 cartes « niveau » */
+.niveaux { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin-bottom: 60px; }
+.niveau {
+    --c: var(--or);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 20px;
+    border-radius: 16px;
+    background: var(--fond-carte);
+    border: 3px solid var(--c);
+    color: var(--texte);
+    text-decoration: none;
+    transition: transform 0.2s;
+}
+.niveau:hover { transform: translateY(-6px); }
+.niveau--profil      { --c: #4cc9f0; }
+.niveau--parcours    { --c: #2ec27e; }
+.niveau--competences { --c: #ff4d4d; }
+.niveau--projets     { --c: #c77dff; }
+.niveau--veille      { --c: #ff9f1c; }
+.niveau--contact     { --c: #ffd23f; }
+.niveau__num { font-family: "Press Start 2P", monospace; font-size: 9px; color: var(--c); }
+.niveau__icone { font-size: 40px; }
+.niveau__nom { font-size: 20px; font-weight: 800; }
+.niveau__sous { color: var(--c); font-weight: 600; }
+.niveau__texte { color: var(--discret); font-size: 14px; flex: 1; }
+.niveau__jouer { font-family: "Press Start 2P", monospace; font-size: 10px; background: var(--c); color: var(--fond); padding: 10px; border-radius: 8px; text-align: center; }
+
+/* ---------- 5. Éléments communs ---------- */
+.grille-2 { display: grid; grid-template-columns: 280px 1fr; gap: 32px; align-items: start; }
+.grille-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+
+.carte {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 18px;
+    border-radius: 14px;
+    background: var(--fond-carte);
+    border: 1px solid var(--bordure);
+}
+.carte small { color: var(--discret); }
+.carte__icone { font-size: 28px; }
+
+.etiquettes { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.etiquette {
+    padding: 4px 12px;
+    border-radius: 999px;
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.liste { padding-left: 20px; }
+.liste li { margin-bottom: 6px; }
+.liste li::marker { content: "▸ "; color: var(--accent); }
+
+/* Barres de niveau (compétences, langues) */
+.barres { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.barres small { color: var(--discret); }
+.barre { height: 10px; background: rgba(255, 255, 255, 0.1); border-radius: 4px; overflow: hidden; margin-top: 4px; }
+.barre__remplie { height: 100%; background: var(--accent); border-radius: 4px; transition: width 1s; }
+
+.bouton {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 999px;
+    border: 2px solid var(--accent);
+    color: var(--texte);
+    text-decoration: none;
+    font-weight: 700;
+    cursor: pointer;
+    background: none;
+    font-size: 15px;
+}
+.bouton:hover, .bouton--plein { background: var(--accent); color: var(--fond); }
+.boutons { display: flex; flex-wrap: wrap; gap: 12px; margin: 30px 0 60px; }
+
+/* ---------- 6. Profil (Vestiaire) ---------- */
+.carte-joueur {
+    text-align: center;
+    padding: 24px;
+    border-radius: 20px 20px 50px 50px;
+    background: linear-gradient(145deg, #fff1b8, #ffd23f 40%, #e0a810);
+    color: #2a1d00;
+    font-weight: 600;
+}
+.carte-joueur__photo { width: 130px; height: 130px; border-radius: 50%; object-fit: cover; }
+.carte-joueur__initiales {
+    display: grid;
+    place-items: center;
+    margin: 0 auto;
+    background: #2a1d00;
+    color: var(--or);
+    font-family: "Press Start 2P", monospace;
+    font-size: 32px;
+}
+.carte-joueur__nom { font-family: "Press Start 2P", monospace; font-size: 16px; }
+
+/* ---------- 7. Parcours (Stade) ---------- */
+.score { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; background: #000; border-radius: 12px; overflow: hidden; margin-top: 20px; }
+.score div { background: #0b0d12; padding: 16px; text-align: center; }
+.score small { display: block; font-family: "Press Start 2P", monospace; font-size: 8px; color: var(--discret); }
+.score b { font-family: "Press Start 2P", monospace; font-size: 22px; color: #ffb347; }
+
+.frise { list-style: none; padding-left: 20px; border-left: 3px solid var(--accent); display: grid; gap: 20px; }
+.frise li { display: flex; flex-direction: column; }
+.frise span, .frise small { color: var(--discret); }
+.direct { background: var(--rouge); color: #fff !important; font-size: 11px; padding: 2px 6px; border-radius: 4px; }
+
+.matchs { display: grid; gap: 16px; }
+.match { border-radius: 14px; overflow: hidden; background: var(--fond-carte); border: 1px solid var(--bordure); }
+.match__entete {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 18px;
+    background: linear-gradient(90deg, rgba(230, 57, 70, 0.3), rgba(46, 194, 126, 0.3));
+    font-family: "Press Start 2P", monospace;
+    font-size: 10px;
+}
+.match__vs { color: #ffb347; }
+.match__corps { padding: 18px; }
+.match__corps h3 { margin: 0 0 8px; }
+
+/* ---------- 8. Compétences (Octogone) ---------- */
+.stat__entete { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+.stat__entete small { display: block; }
+.stat__code { background: var(--accent); color: var(--fond); font-family: "Press Start 2P", monospace; font-size: 10px; padding: 8px; border-radius: 6px; }
+.stat__moyenne { margin-left: auto; font-family: "Press Start 2P", monospace; color: var(--or); font-size: 18px; }
+
+/* ---------- 9. Projets (Arcade) ---------- */
+.borne {
+    display: flex;
+    flex-direction: column;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 3px solid var(--couleur);
+    background: var(--fond-carte);
+    color: var(--texte);
+    text-decoration: none;
+    transition: transform 0.2s;
+}
+.borne:hover { transform: translateY(-6px); }
+.borne__ecran { position: relative; height: 160px; display: grid; place-items: center; background: #05030a; overflow: hidden; }
+.borne__ecran img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.45; }
+.borne__ecran span { position: relative; font-family: "Press Start 2P", monospace; font-size: 13px; text-shadow: 2px 2px 0 #000; padding: 0 12px; text-align: center; }
+.borne__info { display: flex; flex-direction: column; gap: 6px; padding: 16px; flex: 1; }
+.borne__info small { font-family: "Press Start 2P", monospace; font-size: 8px; color: var(--couleur); }
+.borne__info span { color: var(--discret); font-size: 14px; flex: 1; }
+.borne__jouer { flex: none !important; background: var(--couleur); color: var(--fond) !important; font-family: "Press Start 2P", monospace; font-size: 10px !important; padding: 10px; border-radius: 8px; text-align: center; }
+
+.projet { --accent: var(--couleur); }
+.projet__resume { font-size: 18px; color: var(--discret); }
+.retour { display: inline-block; margin-top: 30px; font-weight: 700; text-decoration: none; }
+.galerie { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
+.galerie figure { margin: 0; border-radius: 10px; overflow: hidden; background: #fff; }
+.galerie img { display: block; width: 100%; height: 160px; object-fit: cover; object-position: top; }
+.galerie figcaption { padding: 6px 10px; color: #14162b; font-size: 13px; font-weight: 600; }
+
+/* ---------- 10. Contact (Mercato) ---------- */
+.bandeau {
+    background: var(--or);
+    color: var(--fond);
+    font-family: "Press Start 2P", monospace;
+    font-size: 10px;
+    line-height: 1.8;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 20px 0 30px;
+}
+.contact {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px;
+    margin-top: 12px;
+    border-radius: 12px;
+    background: var(--fond-carte);
+    border: 1px solid var(--bordure);
+    color: var(--texte);
+    text-decoration: none;
+    font-size: 22px;
+}
+.contact span { font-size: 15px; font-weight: 600; word-break: break-all; }
+.contact small { display: block; color: var(--discret); font-weight: 400; }
+.contact:hover { border-color: var(--accent); }
+
+.formulaire { background: #f6f1e1; color: #1a1a1a; padding: 24px; border-radius: 16px; display: grid; gap: 12px; margin-bottom: 60px; }
+.formulaire h2 { margin: 0; color: #1a1a1a; }
+.formulaire label { display: grid; gap: 6px; font-weight: 600; font-size: 14px; }
+.formulaire input, .formulaire select, .formulaire textarea {
+    font: inherit;
+    padding: 10px;
+    border: 2px solid #d9d0b4;
+    border-radius: 8px;
+}
+.formulaire .bouton { color: #1a1a1a; border-color: #1a1a1a; }
+
+.message { padding: 10px 14px; border-radius: 8px; margin: 0; }
+.message p { margin: 4px 0; }
+.message--ok { background: #d1f5e0; color: #0b5d33; }
+.message--erreur { background: #fde0e0; color: #8f1d27; }
+
+/* ---------- 11. Veille (Radar) ---------- */
+.veille-sujet { gap: 0; }
+.veille-sujet p { margin: 8px 0; }
+.veille-sujet__titre { font-family: "Press Start 2P", monospace; font-size: 14px; color: var(--accent); }
+.veille-sujet__question { font-size: 20px; font-weight: 800; }
+
+.etapes { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+.etape__num { font-family: "Press Start 2P", monospace; font-size: 9px; color: var(--accent); }
+
+.sources { display: flex; flex-wrap: wrap; gap: 10px; }
+.source {
+    display: flex;
+    flex-direction: column;
+    padding: 10px 14px;
+    border-radius: 10px;
+    background: var(--fond-carte);
+    border: 1px solid var(--bordure);
+    color: var(--texte);
+    text-decoration: none;
+}
+.source small { color: var(--discret); font-size: 12px; }
+.source:hover { border-color: var(--accent); }
+.sources__categorie { font-size: 16px; margin: 20px 0 10px; }
+.sources__categorie small { color: var(--discret); font-weight: 400; }
+.actu__corps .actu__autres { margin: 6px 0 0; font-size: 13px; }
+.actu__autres a { font-weight: 400; font-size: 13px; }
+
+.filtres { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 24px; }
+.filtres .bouton { padding: 8px 14px; font-size: 14px; }
+
+.actus { display: grid; gap: 14px; }
+.actus__mois { font-family: "Press Start 2P", monospace; font-size: 11px; color: var(--discret); margin: 16px 0 0; }
+.actu {
+    --c: var(--accent);
+    display: flex;
+    gap: 16px;
+    padding: 16px;
+    border-radius: 14px;
+    background: var(--fond-carte);
+    border: 1px solid var(--bordure);
+    border-left: 5px solid var(--c);
+}
+.actu--attaque { --c: #ff4d4d; }
+.actu--defense { --c: #2ec27e; }
+.actu--cadre   { --c: #4cc9f0; }
+.actu.cache { display: none; }
+.actu__date { flex: none; width: 70px; text-align: center; }
+.actu__date b { display: block; font-family: "Press Start 2P", monospace; font-size: 22px; color: var(--c); }
+.actu__date small { font-family: "Press Start 2P", monospace; font-size: 8px; color: var(--discret); }
+.actu__corps h3 { margin: 6px 0; }
+.actu__corps p { margin: 0 0 8px; color: var(--discret); }
+.actu__corps a { font-weight: 600; font-size: 14px; }
+.actu__theme { font-size: 13px; font-weight: 600; color: var(--c); }
+
+/* ---------- 12. Pied de page ---------- */
+.pied { border-top: 1px solid var(--bordure); margin-top: 40px; color: var(--discret); font-size: 14px; }
+.pied__contenu { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding: 20px 0; }
+.pied p { margin: 0; }
+.progression { color: var(--or); font-weight: 600; }
+
+/* ---------- 13. Responsive (mobile) ---------- */
+@media (max-width: 800px) {
+    .burger { display: block; }
+    .menu {
+        display: none; /* caché par défaut, affiché par le JavaScript */
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        background: var(--fond);
+        padding: 12px 16px;
+        border-bottom: 2px solid var(--accent);
+    }
+    .menu.ouvert { display: flex; }
+    .grille-2 { grid-template-columns: 1fr; }
+    .carte-joueur { max-width: 300px; margin: 0 auto; }
+    .score b { font-size: 16px; }
+    .actu { flex-direction: column; gap: 4px; }
+    .actu__date { width: auto; text-align: left; }
+    .actu__date b { display: inline; font-size: 16px; }
+}
