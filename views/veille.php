@@ -52,14 +52,18 @@ $compteurs = array_count_values(array_column($actualites, 'theme'));
 </div>
 
 <h2>Mes sources</h2>
-<div class="sources">
-    <?php foreach ($methode['sources'] as $source): ?>
-        <a class="source" href="<?= e($source['url']) ?>" target="_blank" rel="noopener">
-            <strong><?= e($source['nom']) ?></strong>
-            <small><?= e($source['type']) ?></small>
-        </a>
-    <?php endforeach; ?>
-</div>
+<p class="discret">Je privilégie les sources officielles et je recoupe toujours une information avec au moins deux médias.</p>
+<?php foreach ($methode['sources'] as $categorie => $sources): ?>
+    <h3 class="sources__categorie"><?= e($categorie) ?> <small>(<?= count($sources) ?>)</small></h3>
+    <div class="sources">
+        <?php foreach ($sources as $source): ?>
+            <a class="source" href="<?= e($source['url']) ?>" target="_blank" rel="noopener">
+                <strong><?= e($source['nom']) ?></strong>
+                <small><?= e($source['type']) ?></small>
+            </a>
+        <?php endforeach; ?>
+    </div>
+<?php endforeach; ?>
 
 <!-- 3. Les actualités, du plus récent au plus ancien -->
 <h2>Les actualités</h2>
@@ -102,6 +106,16 @@ $compteurs = array_count_values(array_column($actualites, 'theme'));
                 <a href="<?= e($actu['url']) ?>" target="_blank" rel="noopener">
                     Source : <?= e($actu['source']) ?> ↗
                 </a>
+                <?php if (!empty($actu['autres'])): ?>
+                    <!-- Autres sources qui confirment l'information (recoupement) -->
+                    <p class="actu__autres">
+                        Voir aussi :
+                        <?php foreach ($actu['autres'] as $i => $autre): ?>
+                            <?= $i > 0 ? '·' : '' ?>
+                            <a href="<?= e($autre['url']) ?>" target="_blank" rel="noopener"><?= e($autre['nom']) ?> ↗</a>
+                        <?php endforeach; ?>
+                    </p>
+                <?php endif; ?>
             </div>
         </article>
     <?php endforeach; ?>

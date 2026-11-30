@@ -53,20 +53,50 @@ class VeilleModel
             'outils' => [
                 ['icone' => '📡', 'nom' => 'Flux RSS (Feedly)', 'texte' => 'Je suis les flux des sites ci-dessous dans un seul agrégateur.'],
                 ['icone' => '🔔', 'nom' => 'Google Alertes',    'texte' => 'Mots-clés : « IA cybersécurité », « deepfake arnaque », « malware IA », « agent IA faille ».'],
-                ['icone' => '📰', 'nom' => 'Newsletters',       'texte' => 'Résumés hebdomadaires (ex. « Menaces & IA » de dcod.ch) pour ne rien rater.'],
+                ['icone' => '📰', 'nom' => 'Newsletters',       'texte' => 'Résumés réguliers par e-mail (ex. « L\'essentiel » de DCOD) pour ne rien rater.'],
                 ['icone' => '💼', 'nom' => 'LinkedIn',          'texte' => 'Je suis des experts et des entreprises de cybersécurité.'],
+                ['icone' => '🎧', 'nom' => 'Podcasts',          'texte' => 'NoLimitSecu, pour écouter des experts pendant les trajets.'],
             ],
+            // Mes sources, rangées par catégorie
             'sources' => [
-                ['nom' => 'CERT-FR',               'type' => 'Officiel (France)', 'url' => 'https://www.cert.ssi.gouv.fr/'],
-                ['nom' => 'ANSSI',                 'type' => 'Officiel (France)', 'url' => 'https://cyber.gouv.fr/'],
-                ['nom' => 'Cybermalveillance.gouv', 'type' => 'Officiel (France)', 'url' => 'https://www.cybermalveillance.gouv.fr/'],
-                ['nom' => 'Zataz',                 'type' => 'Média FR',          'url' => 'https://www.zataz.com/'],
-                ['nom' => 'LeMagIT',               'type' => 'Média FR',          'url' => 'https://www.lemagit.fr/'],
-                ['nom' => 'Le Monde Informatique', 'type' => 'Média FR',          'url' => 'https://www.lemondeinformatique.fr/'],
-                ['nom' => 'The Hacker News',       'type' => 'Média EN',          'url' => 'https://thehackernews.com/'],
-                ['nom' => 'BleepingComputer',      'type' => 'Média EN',          'url' => 'https://www.bleepingcomputer.com/'],
-                ['nom' => 'Google Threat Intelligence', 'type' => 'Éditeur',      'url' => 'https://cloud.google.com/blog/topics/threat-intelligence'],
-                ['nom' => 'Microsoft Security',    'type' => 'Éditeur',           'url' => 'https://www.microsoft.com/en-us/security/blog/'],
+                'Sites officiels' => [
+                    ['nom' => 'CERT-FR',                'type' => 'Alertes et rapports de menace (ANSSI)', 'url' => 'https://www.cert.ssi.gouv.fr/'],
+                    ['nom' => 'ANSSI',                  'type' => 'Agence française de cybersécurité',      'url' => 'https://cyber.gouv.fr/'],
+                    ['nom' => 'Cybermalveillance.gouv', 'type' => 'Arnaques et conseils grand public',      'url' => 'https://www.cybermalveillance.gouv.fr/'],
+                    ['nom' => 'CNIL',                   'type' => 'IA et données personnelles',             'url' => 'https://www.cnil.fr/fr/intelligence-artificielle'],
+                    ['nom' => 'ENISA',                  'type' => 'Agence européenne de cybersécurité',     'url' => 'https://www.enisa.europa.eu/'],
+                ],
+                'Médias français' => [
+                    ['nom' => 'Zataz',                  'type' => 'Actualité cyber et fuites de données',   'url' => 'https://www.zataz.com/'],
+                    ['nom' => 'LeMagIT',                'type' => 'IT et sécurité en entreprise',           'url' => 'https://www.lemagit.fr/'],
+                    ['nom' => 'Le Monde Informatique',  'type' => 'Actualité IT',                           'url' => 'https://www.lemondeinformatique.fr/'],
+                    ['nom' => 'Next',                   'type' => 'Numérique, droit et sécurité',           'url' => 'https://next.ink/'],
+                    ['nom' => 'Numerama Cyberguerre',   'type' => 'Rubrique cybersécurité',                 'url' => 'https://www.numerama.com/cyberguerre/'],
+                    ['nom' => 'Clubic',                 'type' => 'High-tech et cybersécurité',             'url' => 'https://www.clubic.com/'],
+                    ['nom' => 'Siècle Digital',         'type' => 'Tech et IA',                             'url' => 'https://siecledigital.fr/'],
+                    ['nom' => 'DCOD',                   'type' => 'Veille cyber et IA (Suisse)',            'url' => 'https://dcod.ch/'],
+                ],
+                'Médias internationaux' => [
+                    ['nom' => 'The Hacker News',        'type' => 'Actualité cyber (anglais)',              'url' => 'https://thehackernews.com/'],
+                    ['nom' => 'BleepingComputer',       'type' => 'Malwares et failles (anglais)',          'url' => 'https://www.bleepingcomputer.com/'],
+                    ['nom' => 'The Register',           'type' => 'Actualité IT (anglais)',                 'url' => 'https://www.theregister.com/'],
+                    ['nom' => 'Security Affairs',       'type' => 'Actualité cyber (anglais)',              'url' => 'https://securityaffairs.com/'],
+                    ['nom' => 'The Record',             'type' => 'Cyber et géopolitique (anglais)',        'url' => 'https://therecord.media/'],
+                    ['nom' => 'Krebs on Security',      'type' => 'Enquêtes sur la cybercriminalité',       'url' => 'https://krebsonsecurity.com/'],
+                ],
+                'Éditeurs et labos de recherche' => [
+                    ['nom' => 'Google Threat Intelligence', 'type' => 'Rapports sur l\'IA détournée',       'url' => 'https://cloud.google.com/blog/topics/threat-intelligence'],
+                    ['nom' => 'Microsoft Security',     'type' => 'Blog et rapports annuels',               'url' => 'https://www.microsoft.com/en-us/security/blog/'],
+                    ['nom' => 'Anthropic',              'type' => 'Rapports sur les usages malveillants',   'url' => 'https://www.anthropic.com/news'],
+                    ['nom' => 'Check Point Research',   'type' => 'Analyses de malwares',                   'url' => 'https://research.checkpoint.com/'],
+                ],
+                'Référentiels' => [
+                    ['nom' => 'OWASP GenAI Security',   'type' => 'Top 10 des risques des LLM et agents IA', 'url' => 'https://genai.owasp.org/'],
+                    ['nom' => 'MITRE ATLAS',            'type' => 'Techniques d\'attaque contre les IA',    'url' => 'https://atlas.mitre.org/'],
+                ],
+                'Podcast' => [
+                    ['nom' => 'NoLimitSecu',            'type' => 'Podcast français sur la cybersécurité',  'url' => 'https://www.nolimitsecu.fr/'],
+                ],
             ],
         ];
     }
@@ -82,6 +112,7 @@ class VeilleModel
                 'resume' => 'Le Google Threat Intelligence Group (GTIG) observe des groupes liés à la Corée du Nord, l\'Iran et la Chine qui utilisent l\'IA pour la reconnaissance, le phishing et le vol de données. Il décrit aussi des malwares (comme PROMPTFLUX) qui appellent une IA pour générer des scripts et modifier leur propre code en cours d\'exécution.',
                 'source' => 'Google (blog officiel)',
                 'url'    => 'https://blog.google/technology/safety-security/gtig-report-ai-malware/',
+                'autres' => [['nom' => 'The Hacker News', 'url' => 'https://thehackernews.com/2025/11/google-uncovers-promptflux-malware-that.html'], ['nom' => 'The Register', 'url' => 'https://www.theregister.com/2025/11/05/attackers_experiment_with_gemini_ai/']],
             ],
             [
                 'date'   => '2025-11-13',
@@ -98,6 +129,7 @@ class VeilleModel
                 'resume' => 'Des utilisateurs de X demandent à l\'IA Grok de « dénuder » des photos de femmes, et parfois de mineurs, sans leur accord. Le parquet de Paris élargit son enquête sur X et le gouvernement saisit l\'Arcom. En France, ce montage sexuel non consenti est puni de 2 ans de prison et 60 000 € d\'amende.',
                 'source' => 'Siècle Digital',
                 'url'    => 'https://siecledigital.fr/2026/01/05/grok-au-coeur-dun-scandale-de-deepfakes-sur-x/',
+                'autres' => [['nom' => 'Next', 'url' => 'https://next.ink/217331/vague-massive-de-deepfakes-generes-par-grok-la-justice-francaise-etend-son-enquete/'], ['nom' => 'Security Affairs', 'url' => 'https://securityaffairs.com/186460/ai/french-authorities-investigate-ai-undressing-deepfakes-on-x.html']],
             ],
             [
                 'date'   => '2026-02-03',
@@ -106,6 +138,7 @@ class VeilleModel
                 'resume' => 'L\'agent IA open source OpenClaw (ex-Clawdbot / Moltbot) publie 3 alertes graves en 3 jours, dont une exécution de code à distance en un clic. Koi Security trouve 341 « skills » malveillantes dans sa boutique d\'extensions. Les agents IA qui ont accès à notre ordinateur deviennent eux-mêmes des cibles.',
                 'source' => 'The Register',
                 'url'    => 'https://www.theregister.com/2026/02/03/openclaw_security_problems/',
+                'autres' => [['nom' => 'Cisco', 'url' => 'https://blogs.cisco.com/ai/personal-ai-agents-like-openclaw-are-a-security-nightmare']],
             ],
             [
                 'date'   => '2026-02-03',
@@ -122,6 +155,7 @@ class VeilleModel
                 'resume' => 'Pour l\'ANSSI, aucune IA n\'a encore réussi à mener seule toutes les étapes d\'une attaque, et elle n\'a pas connaissance de cyberattaque menée avec l\'IA contre des acteurs français. Elle alerte en revanche sur les IA prises pour cibles : empoisonnement de modèles, « slopsquatting » (faux paquets inventés par l\'IA) et failles des agents MCP.',
                 'source' => 'ANSSI / CERT-FR',
                 'url'    => 'https://cyber.gouv.fr/actualites/synthese-de-la-menace-sur-lia-generative-face-aux-attaques-informatiques/',
+                'autres' => [['nom' => 'Rapport complet (PDF)', 'url' => 'https://www.cert.ssi.gouv.fr/uploads/CERTFR-2026-CTI-001.pdf'], ['nom' => 'Le Monde Informatique', 'url' => 'https://www.lemondeinformatique.fr/actualites/lire-l-anssi-livre-son-bilan-de-la-menace-ia-en-2025-99262.html'], ['nom' => 'Clubic', 'url' => 'https://www.clubic.com/actualite-599041-de-nombreux-groupes-de-hackers-exploitent-l-ia-generative-pour-leurs-cyberattaques-confirme-l-anssi.html']],
             ],
             [
                 'date'   => '2026-02-12',
@@ -138,6 +172,7 @@ class VeilleModel
                 'resume' => 'Anthropic lance un outil qui analyse le code source, trouve des vulnérabilités et propose des correctifs, toujours validés par un humain. Avec son modèle Opus 4.6, l\'équipe dit avoir trouvé plus de 500 failles dans des projets open source utilisés en production.',
                 'source' => 'Anthropic',
                 'url'    => 'https://www.anthropic.com/news/claude-code-security',
+                'autres' => [['nom' => 'Security Affairs', 'url' => 'https://securityaffairs.com/188358/ai/anthropic-unveils-claude-code-security-to-detect-and-fix-code-bugs.html']],
             ],
             [
                 'date'   => '2026-04-07',
@@ -146,6 +181,7 @@ class VeilleModel
                 'resume' => 'Anthropic s\'associe à AWS, Apple, Google, Microsoft, Cisco, CrowdStrike, NVIDIA, la Linux Foundation… Son modèle non publié Claude Mythos Preview aurait trouvé des milliers de failles graves dans tous les grands systèmes d\'exploitation et navigateurs. Le but : corriger avant que des attaquants aient les mêmes capacités.',
                 'source' => 'Anthropic',
                 'url'    => 'https://www.anthropic.com/glasswing',
+                'autres' => [['nom' => 'The New Stack', 'url' => 'https://thenewstack.io/anthropic-glasswing-mythos-cybersecurity/']],
             ],
             [
                 'date'   => '2026-05-04',
@@ -178,6 +214,7 @@ class VeilleModel
                 'resume' => 'Sysdig décrit une attaque où un agent IA a fait la partie technique : entrée par une faille de Langflow, accès à une base MySQL, chiffrement de plus de 1 300 enregistrements et note de rançon. Mais un humain avait choisi la victime et fourni les identifiants.',
                 'source' => 'TechCrunch',
                 'url'    => 'https://techcrunch.com/2026/07/06/the-first-ai-run-ransomware-attack-still-needed-a-human/',
+                'autres' => [['nom' => 'Forbes', 'url' => 'https://www.forbes.com/sites/jonmarkman/2026/07/07/the-first-ransomware-attack-run-from-start-to-finish-by-an-ai-agent/']],
             ],
             [
                 'date'   => '2026-09-02',
@@ -186,6 +223,7 @@ class VeilleModel
                 'resume' => 'Plusieurs agents IA (Charlotte AI) enquêtent ensemble sur les alertes : postes de travail, identités, cloud, réseau. Le SOC surveille aussi les attaques contre les IA de l\'entreprise (injection de prompt, fuite de données via un assistant). Annonce d\'un éditeur : à lire avec recul.',
                 'source' => 'CrowdStrike (communiqué)',
                 'url'    => 'https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-unveils-next-evolution-agentic-soc',
+                'autres' => [['nom' => 'Blog CrowdStrike', 'url' => 'https://www.crowdstrike.com/en-us/blog/crowdstrike-delivers-next-evolution-of-agentic-soc/']],
             ],
             [
                 'date'   => '2026-09-24',
@@ -226,6 +264,7 @@ class VeilleModel
                 'resume' => 'Détectée le 22 octobre, l\'attaque utilisait un outil d\'IA accessible au grand public. La Commission a déconnecté plusieurs applications par précaution. Pas de preuve de fuite massive de données ni de demande de rançon ; l\'auteur et l\'outil n\'ont pas été dévoilés.',
                 'source' => 'Le Quotidien du Peuple (dépêche Xinhua)',
                 'url'    => 'http://french.people.com.cn/International/n3/2026/1120/c31356-20521251.html',
+                'autres' => [['nom' => 'Ouest-France', 'url' => 'https://www.ouest-france.fr/societe/cyberattaque/la-commission-europeenne-a-ete-la-cible-dune-cyberattaque-assistee-par-lintelligence-artificielle-en-octobre-3a59bd10-e412-11f1-a3b1-0c6de532ce7d']],
             ],
         ];
 

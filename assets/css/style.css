@@ -333,6 +333,10 @@ h2 {
 }
 .source small { color: var(--discret); font-size: 12px; }
 .source:hover { border-color: var(--accent); }
+.sources__categorie { font-size: 16px; margin: 20px 0 10px; }
+.sources__categorie small { color: var(--discret); font-weight: 400; }
+.actu__corps .actu__autres { margin: 6px 0 0; font-size: 13px; }
+.actu__autres a { font-weight: 400; font-size: 13px; }
 
 .filtres { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 24px; }
 .filtres .bouton { padding: 8px 14px; font-size: 14px; }
